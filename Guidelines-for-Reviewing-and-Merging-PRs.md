@@ -11,7 +11,7 @@
 * Anything that you are not sure about the technical correctness of:
   1. Add the `Needs Tech Review` label.
   1. Assign a reviewer based on who is listed as a `reviewer` in the file or as appropriate from the [Tech reviewers](https://github.com/kubernetes/kubernetes.github.io/wiki/Tech-reviewers) list.
-  1. If a tech review has been given but changes have been requested by the reviewer, change the label from `Needs Tech Review` to `Tech Review: Open Issues`.
+  1. If a tech review has been performed but changes have been requested by the reviewer, change the label from `Needs Tech Review` to `Tech Review: Open Issues`.
   1. Once all tech issues have been addressed and the reviewer(s) give(s) their `/lgtm`, change the label from `Tech Review: Open Issues` to `Tech LGTM`. 
 
 Once a PR has a `Docs LGTM` and, if needed, a `Tech LGTM`, you can then merge it or write a comment to @chenopis or @zacharysarah to tell one of them to merge it.

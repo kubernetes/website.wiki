@@ -3,7 +3,7 @@
 * If it's a simple typo, URL, or grammatical fix, then: 
   1. Make sure it's correct. 
   1. Check the preview to verify that the page renders correctly and/or the links work.
-  1. Add the label `Docs LGTM`.
+  1. Add the `Docs LGTM` label.
 * For something more lengthy: 
   1. Do an edit pass.
   1. Suggest any changes in a review.

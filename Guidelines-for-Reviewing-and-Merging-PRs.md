@@ -25,4 +25,4 @@ Once a PR has a `Docs LGTM` and, if needed, a `Tech LGTM`, you can then merge it
 * Otherwise, use "Rebase and merge." 
 * Only use "Merge pull request" if the branch is up-to-date and there is only one commit.
 
-**NOTE:** If you see the "This branch is out-of-date with the base branch" warning, it may block the PR from being merged. Repo admins or members of sig-docs-maintainers can override this, but if you do not have sufficient privileges, you can ask the PR author to update the branch -- there is an "Update branch" button in the UI that they can click. If you run into any issues, contact @chenopis or @zacharysarah.
+**NOTE:** If you see the "This branch is out-of-date with the base branch" warning, it may block the PR from being merged. Repo admins can override this, but if you do not have sufficient privileges, you can ask the PR author to update the branch -- there is an "Update branch" button in the UI that they can click. If you run into any issues, contact @chenopis or @zacharysarah.

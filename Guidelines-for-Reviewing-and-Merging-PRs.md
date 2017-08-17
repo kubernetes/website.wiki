@@ -10,7 +10,7 @@
   1. If there are any outstanding issues that need to be resolved, add the `Docs Review: Open Issues` label.
 * Anything that you are not sure about the technical correctness of:
   1. Add the `Needs Tech Review` label.
-  1. Assign a reviewer based on who is listed as a `reviewer` in the file or as appropriate from the [Tech-reviewers](https://github.com/kubernetes/kubernetes.github.io/wiki/Tech-reviewers) list. 
+  1. Assign a reviewer based on who is listed as a `reviewer` in the file or as appropriate from the [Tech reviewers](https://github.com/kubernetes/kubernetes.github.io/wiki/Tech-reviewers) list. 
 
 Once a PR has a `Docs LGTM` and, if needed, a `Tech LGTM`, you can then merge it or write a comment to @chenopis or @zacharysarah to tell one of them to merge it.
 

@@ -1,4 +1,4 @@
-## Guidelines for reviewing a PR
+## Reviewing a PR
 
 * If it's a simple typo, URL, or grammatical fix, then: 
   1. Make sure it's correct. 
@@ -14,7 +14,7 @@
 
 Once a PR has a `Docs LGTM` and, if needed, a `Tech LGTM`, you can then merge it or write a comment to @chenopis or @zacharysarah to tell one of them to merge it.
 
-## Guidelines for merging a PR
+## Merging a PR
 
 * If there are multiple commits, use "Squash and merge." 
 * Otherwise, use "Rebase and merge." 

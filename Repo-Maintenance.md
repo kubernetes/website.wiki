@@ -4,7 +4,7 @@ This page describes how the docs team maintains this repository. It contains inf
 
 ### Redirects
 
-- *5 spaces for redirects:* When adding entries to the [`_redirects`](https://github.com/kubernetes/kubernetes.github.io/blob/master/_redirects) file, separate source URLs, target URLs, and redirect types by 5 spaces. For example:
+- **5 spaces for redirects:** When adding entries to the [`_redirects`](https://github.com/kubernetes/kubernetes.github.io/blob/master/_redirects) file, separate source URLs, target URLs, and redirect types by 5 spaces. For example:
 ```
 /docs/admin/     /docs/concepts/cluster-administration/cluster-administration-overview/     301
 ```

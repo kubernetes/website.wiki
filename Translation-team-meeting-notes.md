@@ -38,5 +38,5 @@ Deepak, Dhilip, Julia | Consult on how to move contents between repositories (Ju
 Andrew | Add repo collaborators/admins to interim translation repo | 
 Andrew | Perform repo cutover on 6 November 2017 | 
 Zach | Set up a wiki page for meeting notes | ✔️ 
-Zach | Set up a wiki page for OpenStack i18n questions | 
+Zach | Set up a wiki page for OpenStack i18n questions | ✔️ 
 Zach | Add an agenda item for cutover go/no go to standing monthly translation meeting | 

@@ -30,7 +30,7 @@
 - Andrew: Propose renaming docs repo to? 
   - “Docs” 😄
 
-## Action Items
+### Action Items
 Responsible | Item | Done
 ------------|------|-----
 Deepak, Dhilip, Julia | Send to Andrew Chen: a list of collaborators and admins who need write access | 

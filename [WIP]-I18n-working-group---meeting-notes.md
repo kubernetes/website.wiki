@@ -10,36 +10,33 @@
 - [Zach Corleissen](https://github.com/zacharysarah)
 
 ### Agenda
-Consensus on what we’re implementing
-Deciding who implements it
-We need to move https://github.com/k8smeetup/k8smeetup.github.io into https://github.com/kubernetes/kubernetes-docs-cn.
-Do this first? (Yes.)
-List of people who need write permissions to repo (add as collaborators) 
-Members need to join Kubernetes org
-Create branches for different languages on an entirely new repo?
-Decide infrastructure first; moving repo contents is an interim step towards best practices.
-Branches or directories for translated content?
-Create repo inside of kubernetes/incubator?
-Ultimately should live inside of docs repo
-Cutover date: 6 November 2017
-GitHub preserves individual contributor statistics
-How much time does Julia’s team need? (Julia: 1 month)
-Propose renaming docs repo to? “Docs” :) 
-Invite OpenStack i18n contributors to present
-Compile a list of questions beforehand
+- Consensus on what we’re implementing
+  - Before we can implement a language selector, we need to move https://github.com/k8smeetup/k8smeetup.github.io into https://github.com/kubernetes/kubernetes-docs-cn.
+    - Do this first? (Yes.)
+    - Action items: List of people who need write permissions to repo (add as collaborators) 
+    - Members need to join Kubernetes org
+    - Create branches for different languages on an entirely new repo?
+      - Decide infrastructure first; moving repo contents is an interim step towards best practices.
+      - Branches or directories for translated content?
+        - Invite OpenStack i18n contributors to present
+        - Compile a list of questions beforehand
+    - Create repo inside of kubernetes/incubator?
+      - No; ultimately translation results should live inside of docs repo
+    - Cutover date: 6 November 2017
+      - Preserving translator credibility: 
+        - GitHub preserves individual contributor statistics
+        - Julia's team tracks contributor stats in a separate spreadsheet
+      - How much time does Julia’s team need? (Julia: 1 month)
+- Andrew: Propose renaming docs repo to? 
+  - “Docs” 😄
 
-Consult Dan Kohn on best practices for translation repo maintenance
-Contact OpenStack folks for information about strategic decisions
-Dhilip will contact OSS contacts in Bangalore
-
-Best practices example: https://bestpractices.coreinfrastructure.org/
-
-Action Items
-Deepak/Dhilip: send a list of users/admins who need write access to be added to interim repo
-Julia: send a list of users/admins who need write access to be added to interim repo
-Andrew: will add repo collaborators to org, perform cutover
-Zach: Set up a wiki with questions for OpenStack i18n contributors to prepare
-Zach: Transcribe these notes to wiki :-)
-Zach: Set up another meeting in two weeks for cutover go/no go (add an agenda item to standing monthly meeting for cutover)
-Deepak/Dhilip: Consult on how to move repo contents
-
+## Action Items
+Responsible | Item | Done
+------------|------|-----
+Deepak, Dhilip, Julia | Send to Andrew Chen: a list of collaborators and admins who need write access | 
+Deepak, Dhilip, Julia | Consult on how to move contents between repositories (Julia will open "the mother of all PRs") | 
+Andrew | Add repo collaborators/admins to interim translation repo | 
+Andrew | Perform repo cutover on 6 November 2017 | 
+Zach | Set up a wiki page for meeting notes | ✔️ 
+Zach | Set up a wiki page for OpenStack i18n questions | 
+Zach | Add an agenda item for cutover go/no go to standing monthly translation meeting | 

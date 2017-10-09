@@ -1,4 +1,4 @@
-# K8s translation working group: implementation
+# K8s i18n implementation working group
 
 ## 9 October 2017
 

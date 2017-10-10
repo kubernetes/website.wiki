@@ -5,8 +5,8 @@
 ### Attendees
 - [Andrew Chen](https://github.com/chenopis)
 - Julia Han
-- Deepak
-- Dhilip
+- [Deepak Vij](https://github.com/deepak-vij)
+- [Dhilip Khumars](https://github.com/dhilipkumars)
 - [Zach Corleissen](https://github.com/zacharysarah)
 
 ### Agenda

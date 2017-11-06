@@ -1,6 +1,6 @@
 # Contributing to K8s docs
 - [Reviewing and merging PRs](https://github.com/kubernetes/kubernetes.github.io/wiki/Guidelines-for-Reviewing-and-Merging-PRs)
-- [Getting tech reviews](https://github.com/kubernetes/kubernetes.github.io/wiki/Tech-reviewers)
+- [Tech reviews](https://github.com/kubernetes/kubernetes.github.io/wiki/Tech-reviewers)
 # Repository maintenance
 - [Repo maintenance](https://github.com/kubernetes/kubernetes.github.io/wiki/Repo-Maintenance)
 # Translation

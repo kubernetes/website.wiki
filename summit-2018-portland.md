@@ -19,7 +19,7 @@
 
 ## Agenda
 
-Refer to #8116.
+Refer to [#8116](https://github.com/kubernetes/website/issues/8116).
 
 ### Getting to know each other
 

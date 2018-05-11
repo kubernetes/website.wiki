@@ -2,7 +2,7 @@
 - [Reviewing and merging PRs](https://github.com/kubernetes/website/wiki/Guidelines-for-Reviewing-and-Merging-PRs)
 - [Tech reviews](https://github.com/kubernetes/website/wiki/Guidelines-for-Reviewing-and-Merging-PRs/wiki/Tech-reviewers)
 # SIG Docs Summits
-- [2018, Portland](https://github.com/kubernetes/website/wiki/Guidelines-for-Reviewing-and-Merging-PRs/wiki/summit-2018-portland)
+- [2018, Portland](https://github.com/kubernetes/website/wiki/SIG-Docs-Summit:-2018,-Portland)
 # Repository maintenance
 - [Repo maintenance](https://github.com/kubernetes/website/wiki/Guidelines-for-Reviewing-and-Merging-PRs/wiki/Repo-Maintenance)
 # Translation

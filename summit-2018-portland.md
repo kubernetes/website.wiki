@@ -1,5 +1,10 @@
 # Kubernetes SIG Docs Summit 2018
 
+## TL,DR
+
+- We set values and agreed on "themes" for 2018
+- Next summit is in Seattle, December 2018
+
 ### Who attended
 
 - @bradamant3

@@ -20,7 +20,7 @@ July 23 | @kbarnard10
 July 30 | @mistyhacks (@zparnold shadows)
 Aug 6 | @zparnold
 Aug 13 | @bradtopol
-Aug 20 | @steveperry-53
+Aug 20 | @kbarnard10
 Aug 27 | @bradamant3 
 Sept 3 | @tengqm
 Sept 10 | @zparnold
@@ -33,12 +33,14 @@ Oct 22 | @steveperry-53
 Oct 29 | @kbarnard10
 Nov 5 | @mistyhacks
 Nov 12 | @zparnold
-Nov 19 | bradamant3
+Nov 19 | @bradamant3
 Nov 26 | @tengqm (US holiday)
-Dec 3 | bradtopol
-Dec 10 | mistyhacks
-Dec 17 | zacharysarah
+Dec 3 | @bradtopol
+Dec 10 | @mistyhacks
+Dec 17 | @zacharysarah
 Dec 24 | None, US holiday
 Dec 31 | None, US holiday
 
-Byes for Q4: @chenopis, kbarnard10, steveperry-53
+Byes for Q4: @chenopis, @kbarnard10, @steveperry-53
+
+UPDATE 1: Swapping @kbarnard10 for @steveperry-53 the week of August 20.

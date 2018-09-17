@@ -23,10 +23,10 @@ Aug 13 | @bradtopol
 Aug 20 | @kbarnard10
 Aug 27 | @bradamant3 
 Sept 3 | @tengqm
-Sept 10 | @zparnold
+Sept 10 | @bradtopol
 Sept 17 | @bradamant3
 Sept 24 | @zacharysarah
-Oct 1 | @bradtopol
+Oct 1 | @zparnold
 Oct 8 | @tengqm
 Oct 15 | @chenopis
 Oct 22 | @steveperry-53

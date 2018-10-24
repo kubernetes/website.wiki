@@ -28,19 +28,21 @@ Sept 17 | @bradamant3
 Sept 24 | @zacharysarah
 Oct 1 | @zparnold
 Oct 8 | @tengqm
-Oct 15 | @chenopis
+Oct 15 | @zacharysarah
 Oct 22 | @steveperry-53
-Oct 29 | @kbarnard10
-Nov 5 | @mistyhacks
+Oct 29 | @cody-clark
+Nov 5 | @cody-clark
 Nov 12 | @zparnold
 Nov 19 | @bradamant3
 Nov 26 | @tengqm (US holiday)
 Dec 3 | @bradtopol
 Dec 10 | @mistyhacks
-Dec 17 | @zacharysarah
+Dec 17 | None, US holiday
 Dec 24 | None, US holiday
 Dec 31 | None, US holiday
 
 Byes for Q4: @chenopis, @kbarnard10, @steveperry-53
 
 UPDATE 1: Swapping @kbarnard10 for @steveperry-53 the week of August 20.
+UPDATE 2: Swapping @zacharysarah for @chenopis the week of October 15.
+Update 3: Swapping @cody-clark for @kbarnard10 and @mistyhacks the weeks of October 29 and November 5.

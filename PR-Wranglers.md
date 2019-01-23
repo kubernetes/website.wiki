@@ -1,53 +1,58 @@
 ## PR Wrangler duties
 
-When reviewing [open pull requests](https://github.com/kubernetes/website/pulls):
+SIG Docs [maintainers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES#L100) take regular turns as PR wrangler.
 
-- Review changes for quality and adherence to the [style guide](https://kubernetes.io/docs/home/contribute/style-guide/)
-- Assign a technical reviewer if needed
-    - Assign reviewers from the `reviewers:` block in the file's front matter.
-- Assign relevant `sig/` label(s)
-- Assign `Docs Review` and `Tech Review` labels to indicate the PR's review status:
+The PR wrangler reviews [open pull requests](https://github.com/kubernetes/website/pulls) and:
+
+- Reviews changes for quality and adherence to the [style guide](https://kubernetes.io/docs/home/contribute/style-guide/)
+- Assigns a technical reviewer if needed
+    - Assigns reviewers from the `reviewers:` block in the file's front matter.
+- Assigns relevant `sig/` label(s)
+- Assigns `Docs Review` and `Tech Review` labels to indicate the PR's review status:
     - "Needs Review" for PRs that haven't yet been reviewed
     - "Open Issues" for PRs that have been reviewed and require further input or action before merging
+- Assigns `/lgtm` and `/approve` labels to PRs that are ready to merge.
 
-## 2018 Schedule Q3/Q4
+## 2019 Schedule Q1/Q2
 
 Week | Approver
 ---|---
-July 9 | @zacharysarah
-July 16 | @chenopis (@kbarnard10 shadows)
-July 23 | @kbarnard10
-July 30 | @mistyhacks (@zparnold shadows)
-Aug 6 | @zparnold
-Aug 13 | @bradtopol
-Aug 20 | @kbarnard10
-Aug 27 | @bradamant3 
-Sept 3 | @tengqm
-Sept 10 | @bradtopol
-Sept 17 | @bradamant3
-Sept 24 | @zacharysarah
-Oct 1 | @zparnold
-Oct 8 | @tengqm
-Oct 15 | @zacharysarah
-Oct 22 | @steveperry-53
-Oct 29 | @cody-clark
-Nov 5 | @cody-clark
-Nov 12 | @zparnold
-Nov 19 | @tengqm (US holiday)
-Nov 26 | @bradamant3
-Dec 3 | @bradtopol
-Dec 10 | @mistyhacks
-Dec 17 | None, US holiday
-Dec 24 | None, US holiday
-Dec 31 | None, US holiday
+Jan 15 | @bradtopol
+Jan 22 | @tfogo
+Jan 29 | @chenopis 
+Feb 4 | @kbarnard10
+Feb 11 | @steveperry-53
+Feb 18 | @zparnold (@rajakavitha1 shadow)
+Feb 25 | @rajakavitha1 
+Mar 4 | @zacharysarah 
+Mar 11 | @cody-clark
+Mar 18 | @jaredbhatti
+Mar 25 | @mistyhacks
+Apr 1 | @ryanmcginnis
+Apr 8 | @tengqm
+Apr 15 | @bradamant3
+Apr 22 | @zacharysarah
+Apr 29 | @bradtopol
+May 6 | @rajakavitha1
+May 13 | @tfogo
+May 20 | @xiangpengzhao
+May 27 | @zhangxiaoyu-zidif
+Jun 3 | @chenopis
+Jun 10 | @ryanmcginnis
+Jun 17 | @steveperry-53
+Jun 24 | @kbarnard10
 
-### Byes for 4Q2018
+### Byes Q1
 
-@chenopis, @kbarnard10, @steveperry-53
+@bradamant3
+@ryanmcginnis
+@tengqm
+@xiangpengzhao
+@zhangxiaoyu-zidif
 
-### Updates
+### Byes Q2
 
-1. Swapping @kbarnard10 for @steveperry-53 the week of August 20.
-2. Swapping @zacharysarah for @chenopis the week of October 15.
-3. Swapping @cody-clark for @kbarnard10 and @mistyhacks the weeks of October 29 and November 5.
-4. Swapping @tengqm and bradamant3 for the weeks of Nov 19/26.
+@cody-clark
+@jaredbhatti 
+@zacharysarah
+@zparnold

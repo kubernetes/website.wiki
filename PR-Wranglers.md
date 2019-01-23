@@ -1,5 +1,3 @@
-## PR Wrangler duties
-
 SIG Docs [maintainers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES#L100) take regular turns as PR wrangler.
 
 The PR wrangler reviews [open pull requests](https://github.com/kubernetes/website/pulls) and:

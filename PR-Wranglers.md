@@ -4,7 +4,7 @@ The PR wrangler reviews [open pull requests](https://github.com/kubernetes/websi
 
 - Reviews changes for quality and adherence to the [style guide](https://kubernetes.io/docs/home/contribute/style-guide/)
 - Assigns a technical reviewer if needed
-    - Assigns reviewers from the `reviewers:` block in the file's front matter.
+    - Assigns reviewers from the `reviewers:` block in the file's front matter
 - Assigns relevant `sig/` label(s)
 - Assigns `Docs Review` and `Tech Review` labels to indicate the PR's review status:
     - "Needs Review" for PRs that haven't yet been reviewed

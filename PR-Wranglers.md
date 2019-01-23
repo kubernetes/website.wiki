@@ -9,7 +9,7 @@ The PR wrangler reviews [open pull requests](https://github.com/kubernetes/websi
 - Assigns `Docs Review` and `Tech Review` labels to indicate the PR's review status:
     - "Needs Review" for PRs that haven't yet been reviewed
     - "Open Issues" for PRs that have been reviewed and require further input or action before merging
-- Assigns `/lgtm` and `/approve` labels to PRs that are ready to merge.
+- Assigns `/lgtm` and `/approve` labels to PRs that are ready to merge
 
 ## 2019 Schedule Q1/Q2
 

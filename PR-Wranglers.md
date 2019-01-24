@@ -1,4 +1,4 @@
-SIG Docs [maintainers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES#L100) take regular turns as PR wrangler. Check out some helpful tips and queries in the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/advanced/#be-the-pr-wrangler-for-a-week).
+SIG Docs [maintainers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES#L100) take regular turns as the PR wrangler for the repository. Check out some helpful tips and queries in the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/advanced/#be-the-pr-wrangler-for-a-week).
 
 The PR wrangler reviews [open pull requests](https://github.com/kubernetes/website/pulls) and:
 

@@ -17,13 +17,13 @@ Week | Approver
 ---|---
 Jan 14 | @bradtopol
 Jan 21 | @tfogo
-Jan 28 | @chenopis 
+Jan 28 | @cody-clark 
 Feb 3 | @kbarnard10
 Feb 10 | @steveperry-53
 Feb 17 | @zparnold (@rajakavitha1 shadow)
 Feb 24 | @rajakavitha1 
 Mar 3 | @zacharysarah 
-Mar 10 | @cody-clark
+Mar 10 | @chenopis
 Mar 17 | @jaredbhatti
 Mar 24 | @mistyhacks
 Mar 31 | @ryanmcginnis
@@ -54,3 +54,6 @@ Jun 23 | @kbarnard10
 @jaredbhatti 
 @zacharysarah
 @zparnold
+
+### Updates
+- Swapped @cody-clark 1/28 for @chenopis 3/10

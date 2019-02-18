@@ -11,6 +11,16 @@ The PR wrangler reviews [open pull requests](https://github.com/kubernetes/websi
     - "Open Issues" for PRs that have been reviewed and require further input or action before merging
 - Assigns `/lgtm` and `/approve` labels to PRs that are ready to merge
 
+## A proposed workflow for a PR wrangler (from a previous wrangler):
+
+1) Use my script to automatically bug people that haven’t signed the CLA [link here](http://localhost)
+2) Start with XS and head towards XXL (in terms of size) PR’s that are english and against master (not dev-1.1x for a release) and try to clear as many as I can.
+A sample GH query (which you can copy and place in the search window of the k/website repo) for the above is here: `is:pr is:open label:size/S label:"cncf-cla: yes" label:"language/en" base:master`
+
+- Generally my goal is to close (either by merge or by PR closure) with things I’m above 90% (and above) certain about
+- For those that I’m not as certain I make a suggestion (using the awesome new GH suggestions feature) inline back to the original person who raised the PR
+- For others I try to keep the conversation moving by asking clarifying questions, involving more technical folks, or running up the chain to sig-docs leadership for additional help
+
 ## 2019 Schedule Q1/Q2
 
 Week | Approver

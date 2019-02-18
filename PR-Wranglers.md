@@ -13,7 +13,7 @@ The PR wrangler reviews [open pull requests](https://github.com/kubernetes/websi
 
 ## A proposed workflow for a PR wrangler (from a previous wrangler):
 
-1) Use my script to automatically bug people that haven’t signed the CLA [link here](http://localhost)
+1) Use a script to automatically bug people that haven’t signed the CLA [link here](https://github.com/zparnold/k8s-docs-pr-botherer)
 2) Start with XS and head towards XXL (in terms of size) PR’s that are english and against master (not dev-1.1x for a release) and try to clear as many as I can.
 A sample GH query (which you can copy and place in the search window of the k/website repo) for the above is here: `is:pr is:open label:size/S label:"cncf-cla: yes" label:"language/en" base:master`
 

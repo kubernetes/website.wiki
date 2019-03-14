@@ -1,4 +1,4 @@
-SIG Docs [maintainers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES#L100) take regular turns as the PR wrangler for the repository. Check out some helpful tips, including search queries, in the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/advanced/#be-the-pr-wrangler-for-a-week).
+SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES#L100) take regular turns as the PR wrangler for the repository. 
 
 The PR wrangler reviews [open pull requests](https://github.com/kubernetes/website/pulls) and:
 
@@ -11,7 +11,9 @@ The PR wrangler reviews [open pull requests](https://github.com/kubernetes/websi
     - "Open Issues" for PRs that have been reviewed and require further input or action before merging
 - Assigns `/lgtm` and `/approve` labels to PRs that are ready to merge
 
-## A proposed workflow for a PR wrangler (from a previous wrangler):
+The [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/advanced/#be-the-pr-wrangler-for-a-week) also has an overview of the role.
+
+## How to wrangle PRs:
 
 1) Use a script to automatically bug people that haven’t signed the CLA [link here](https://github.com/zparnold/k8s-docs-pr-botherer)
 2) Start with XS and head towards XXL (in terms of size) PR’s that are english and against master (not dev-1.1x for a release) and try to clear as many as I can.

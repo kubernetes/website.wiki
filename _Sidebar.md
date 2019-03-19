@@ -1,5 +1,4 @@
 # Contributing to K8s docs
-- [Tech reviews](https://github.com/kubernetes/website/wiki/Guidelines-for-Reviewing-and-Merging-PRs/wiki/Tech-reviewers)
 - [PR wranglers](https://github.com/kubernetes/website/wiki/PR-Wranglers)
 # SIG Docs planning sessions
 - [2019Q1, Seattle](https://github.com/kubernetes/website/wiki/SIG-Docs-quarterly-planning,-2018-Q4-(KubeCon-Seattle))

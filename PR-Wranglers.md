@@ -1,27 +1,4 @@
-SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES#L100) take regular turns as the PR wrangler for the repository. 
-
-The PR wrangler reviews [open pull requests](https://github.com/kubernetes/website/pulls) and:
-
-- Reviews changes for quality and adherence to the [style guide](https://kubernetes.io/docs/home/contribute/style-guide/)
-- Assigns a technical reviewer if needed
-    - Assigns reviewers from the `reviewers:` block in the file's front matter
-- Assigns relevant `sig/` label(s)
-- Assigns `Docs Review` and `Tech Review` labels to indicate the PR's review status:
-    - "Needs Review" for PRs that haven't yet been reviewed
-    - "Open Issues" for PRs that have been reviewed and require further input or action before merging
-- Assigns `/lgtm` and `/approve` labels to PRs that are ready to merge
-
-The [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/advanced/#be-the-pr-wrangler-for-a-week) also has an overview of the role.
-
-## How to wrangle PRs:
-
-1) Use a script to automatically bug people that haven’t signed the CLA [link here](https://github.com/zparnold/k8s-docs-pr-botherer)
-2) Start with XS and head towards XXL (in terms of size) PR’s that are english and against master (not dev-1.1x for a release) and try to clear as many as I can.
-A sample GH query (which you can copy and place in the search window of the k/website repo) for the above is here: `is:pr is:open label:size/S label:"cncf-cla: yes" label:"language/en" base:master`
-
-- Generally my goal is to close (either by merge or by PR closure) with things I’m above 90% (and above) certain about
-- For those that I’m not as certain I make a suggestion (using the awesome new GH suggestions feature) inline back to the original person who raised the PR
-- For others I try to keep the conversation moving by asking clarifying questions, involving more technical folks, or running up the chain to sig-docs leadership for additional help
+SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES) take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/advanced/#be-the-pr-wrangler-for-a-week).
 
 ## 2019 Schedule Q1/Q2
 

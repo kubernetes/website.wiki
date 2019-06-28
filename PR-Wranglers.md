@@ -1,6 +1,6 @@
 SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES) take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/advanced/#be-the-pr-wrangler-for-a-week).
 
-## 2019 Schedule Q3/Q4
+## 2019 Schedule Q1/Q2
 
 Week | Approver
 ---|---
@@ -16,7 +16,6 @@ Mar 10 | @cody-clark
 Mar 17 | @jaredbhatti
 Mar 24 | @mistyhacks
 Mar 31 | @ryanmcginnis
-
 Apr 7 | @tengqm
 Apr 14 | @bradamant3
 Apr 21 | @jaredbhatti
@@ -30,6 +29,10 @@ Jun 9 | @ryanmcginnis
 Jun 16 | @steveperry-53
 Jun 23 | @kbarnard10
 
+## 2019 Schedule Q1/Q2
+
+Week | Approver
+---|---
 June 30 | @cody-clark
 July 7 | @zparnold
 July 14 | @bradamant3
@@ -44,7 +47,6 @@ Sep 8 | @chenopis
 Sep 15 | @mistyhacks
 Sep 22 | @steveperry-53
 Sep 29 | @stewart-yu
-
 Oct 6 | @zacharysarah
 Oct 13 | @zparnold
 Oct 20 | @bradtopol

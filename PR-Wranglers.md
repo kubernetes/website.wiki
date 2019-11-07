@@ -23,11 +23,10 @@ Oct 13 | @zparnold
 Oct 20 | @bradtopol
 Oct 27 | @chenopis
 Nov 3 | @makoscafee
-Nov 7 | @rajakavitha1
 Nov 10 | @tfogo
 Nov 17 | @ryanmcginnis
 Nov 24 | @tengqm
-Dec 1 | @stewart-yu
+Dec 1 | @rajakavitha1
 Dec 8 | @jaredbhatti
 Dec 15 | @kbarnard10
 Dec 22 | No wrangler (winter holidays)

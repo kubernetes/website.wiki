@@ -16,14 +16,14 @@ Mar 1 | @gochist
 Mar 8 | @jaredbhatti
 Mar 15 | @jimangel
 Mar 22 | @tengqm
-Mar 29 | <NEEDED>
+Mar 29 | @sftim
 Apr 5 | @xiangpengzhao
-Apr 12 | <NEEDED>
+Apr 12 | @sftim
 Apr 19 | @zparnold
 Apr 26 | @bradtopol
 May 3 | @Rajakavitha1
 May 10 | @kbhawkey
-May 17 | <NEEDED>
+May 17 | @kbarnard10
 May 24 | @zacharysarah
 May 31 | @makoscafee
 Jun 7 | <NEEDED>

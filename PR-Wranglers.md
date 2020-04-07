@@ -26,7 +26,7 @@ May 10 | @kbhawkey
 May 17 | @kbarnard10
 May 24 | @zacharysarah
 May 31 | @makoscafee
-Jun 7 | <NEEDED>
+Jun 7 | @jimangel
 Jun 14 | <NEEDED>
 Jun 21 | @sftim
 Jun 28 | @zparnold

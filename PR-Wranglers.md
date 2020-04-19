@@ -19,7 +19,7 @@ Mar 22 | @tengqm
 Mar 29 | @sftim
 Apr 5 | @zacharysarah
 Apr 12 | @sftim
-Apr 19 | @zparnold
+Apr 19 | @jimangel
 Apr 26 | @bradtopol
 May 3 | @Rajakavitha1
 May 10 | @kbhawkey

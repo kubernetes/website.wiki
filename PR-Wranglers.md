@@ -27,6 +27,34 @@ May 17 | @kbarnard10
 May 24 | @zacharysarah
 May 31 | @makoscafee
 Jun 7 | @jimangel
-Jun 14 | <NEEDED>
+Jun 14 | @tengqm
 Jun 21 | @sftim
 Jun 28 | @zparnold
+Jul 5  | vacation
+Jul 12 | @daminisatya
+Jul 19 | @Rajakavitha1
+Jul 26 | @onlydole
+Aug 2  | @kbhawkey
+Aug 9  | @kbarnard10
+Aug 16 | @zacharysarah
+Aug 23 | @makoscafee
+Aug 30 | @savitharaghunathan
+Sep 6  | @steveperry-53
+Sep 13 | @tengqm
+Sep 20 | @vineethreddy02
+Sep 27 | @xiangpengzhao
+Oct 4  | @zparnold
+Oct 11 | @Rajakavitha1
+Oct 18 | @kbhawkey
+Oct 25 | @kbarnard10
+Nov  1 | @onlydole
+Nov  8 | @makoscafee
+Nov 15 | KubeCon
+Nov 22 | Thanksgiving
+Nov 29 | @sftim
+Dec 6  | @daminisatya
+Dec 13 | @vineethreddy02
+Dec 20 | Holiday
+Dec 27 | Holiday
+
+

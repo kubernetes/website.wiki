@@ -31,8 +31,8 @@ Jun 14 | @tengqm
 Jun 21 | @sftim
 Jun 28 | @zparnold
 Jul 5  | vacation
-Jul 12 | @daminisatya
-Jul 19 | @Rajakavitha1
+Jul 12 | @CelesteHorgan
+Jul 19 | @CelesteHorgan
 Jul 26 | @zacharysarah
 Aug 2  | @kbhawkey
 Aug 9  | @kbarnard10

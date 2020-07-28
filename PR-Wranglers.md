@@ -1,4 +1,4 @@
-SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES) take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/advanced/#be-the-pr-wrangler-for-a-week).
+SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES) take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/participate/pr-wranglers/).
 
 ## 2020 Schedule Q1/Q2
 

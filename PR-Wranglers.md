@@ -37,7 +37,7 @@ Jul 26 | @jimangel
 Aug 2  | @kbhawkey
 Aug 9  | @kbarnard10
 Aug 16 | @zacharysarah
-Aug 23 | @makoscafee
+Aug 23 | ~~@makoscafee~~
 Aug 30 | @CelesteHorgan
 Sep 6  | @steveperry-53
 Sep 13 | @tengqm
@@ -48,7 +48,7 @@ Oct 11 | @Rajakavitha1
 Oct 18 | @kbhawkey
 Oct 25 | @kbarnard10
 Nov  1 | @onlydole
-Nov  8 | @makoscafee
+Nov  8 | @jimangel
 Nov 15 | KubeCon
 Nov 22 | Thanksgiving
 Nov 29 | @sftim

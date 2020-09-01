@@ -39,7 +39,7 @@ Aug 9  | @kbarnard10
 Aug 16 | @zacharysarah
 Aug 23 | ~~@makoscafee~~
 Aug 30 | @CelesteHorgan
-Sep 6  | **needs volunteer**
+Sep 6  | @onlydole
 Sep 13 | @tengqm
 Sep 20 | @vineethreddy02
 Sep 27 | @xiangpengzhao

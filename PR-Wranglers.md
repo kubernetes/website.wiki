@@ -43,7 +43,7 @@ Sep 6  | @onlydole
 Sep 13 | @tengqm
 Sep 20 | @vineethreddy02
 Sep 27 | 
-Oct 4  | @zparnold
+Oct 4  |
 Oct 11 | @Rajakavitha1
 Oct 18 | @kbhawkey
 Oct 25 | @kbarnard10

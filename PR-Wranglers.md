@@ -42,8 +42,8 @@ Aug 30 | @CelesteHorgan
 Sep 6  | @onlydole
 Sep 13 | @tengqm
 Sep 20 | @vineethreddy02
-Sep 27 | 
-Oct 4  |
+Sep 27 | @sftim
+Oct 4  | @bradtopol
 Oct 11 | @Rajakavitha1
 Oct 18 | @kbhawkey
 Oct 25 | @kbarnard10

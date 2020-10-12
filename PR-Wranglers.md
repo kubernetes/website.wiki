@@ -44,7 +44,7 @@ Sep 13 | @tengqm
 Sep 20 | @vineethreddy02
 Sep 27 | @sftim
 Oct 4  | @bradtopol
-Oct 11 | @Rajakavitha1
+Oct 11 | @zparnold
 Oct 18 | @kbhawkey
 Oct 25 | @kbarnard10
 Nov  1 | @onlydole

@@ -50,7 +50,7 @@ Oct 25 | @kbarnard10
 Nov  1 | @onlydole
 Nov  8 | @jimangel
 Nov 15 | KubeCon
-Nov 22 | Thanksgiving
+Nov 22 | Thanksgiving / @qiming
 Nov 29 | @sftim
 Dec 6  | @daminisatya
 Dec 13 | @vineethreddy02

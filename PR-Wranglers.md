@@ -36,7 +36,7 @@ Jul 25 | @zacharysarah
 Aug 1  | @zparnold
 Aug 8  | @annajung
 Aug 15 | @bradtopol
-Aug 22 | ~~@makoscafee~~
+Aug 22 | @zparnold
 Aug 29 | @CelesteHorgan
 Sep 5  | @irvifa
 Sep 12 | @jimangel

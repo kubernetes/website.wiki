@@ -6,7 +6,7 @@ Week | Approver
 ---|---
 Jan 3 | @bradtopol
 Jan 10 | @sftim
-Jan 17 | @annajung 
+Jan 17 | @onlydole 
 Jan 31 | @CelesteHorgan
 Feb 7 | @irvifa
 Feb 14 | @jimangel
@@ -18,7 +18,7 @@ Mar 21 | @steveperry-53
 Mar 28 | @tengqm
 Apr 4 | @zacharysarah
 Apr 11 | @zparnold
-Apr 18 | @annajung
+Apr 18 | @kbhawkey
 Apr 25 | @bradtopol
 May 2 | KubeCon EU
 May 9 | @CelesteHorgan
@@ -34,7 +34,7 @@ Jul 11 | @steveperry-53
 Jul 18 | @tengqm
 Jul 25 | @zacharysarah
 Aug 1  | @zparnold
-Aug 8  | @annajung
+Aug 8  | @savitharaghunathan
 Aug 15 | @bradtopol
 Aug 22 | @sftim
 Aug 29 | @CelesteHorgan
@@ -51,7 +51,7 @@ Nov  7 | @tengqm
 Nov 14 | @zacharysarah
 Nov 21 | Thanksgiving
 Nov 28 | @zparnold
-Dec 5  | @annayoung
+Dec 5  | @jimangel
 Dec 12 | @bradtopol
 Dec 19 | Holiday
 Dec 26 | Holiday

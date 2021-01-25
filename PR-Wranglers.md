@@ -7,6 +7,7 @@ Week | Approver
 Jan 3 | @bradtopol
 Jan 10 | @sftim
 Jan 17 | @onlydole 
+Jan 24 | @bradtopol
 Jan 31 | @CelesteHorgan
 Feb 7 | @irvifa
 Feb 14 | @jimangel

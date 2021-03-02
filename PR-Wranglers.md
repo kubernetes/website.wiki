@@ -14,7 +14,7 @@ Feb 14 | @jimangel
 Feb 21 | @kbarnard10
 Feb 28 | @kbhawkey 
 Mar 7 | @onlydole 
-Mar 14 | @savitharaghunathan
+Mar 14 | @CelesteHorgan
 Mar 21 | @steveperry-53
 Mar 28 | @tengqm
 Apr 4 | @zacharysarah
@@ -22,7 +22,7 @@ Apr 11 | @zparnold
 Apr 18 | @kbhawkey
 Apr 25 | @bradtopol
 May 2 | KubeCon EU
-May 9 | @CelesteHorgan
+May 9 | @savitharaghunathan
 May 16 | @irvifa
 May 23 | @jimangel
 May 30 | @kbarnard10

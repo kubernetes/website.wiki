@@ -39,14 +39,14 @@ Aug 8  | @savitharaghunathan
 Aug 15 | @bradtopol
 Aug 22 | @sftim
 Aug 29 | @CelesteHorgan
-Sep 5  | @irvifa
+Sep 5  | 
 Sep 12 | @jimangel
-Sep 19 | @kbarnard10
+Sep 19 | 
 Sep 26 | @kbhawkey
 Oct 3  | @onlydole
 Oct 10 | KubeCon NA
 Oct 17 | @savitharaghunathan
-Oct 24 | @steveperry-53
+Oct 24 | 
 Oct 31 | @sftim
 Nov  7 | @tengqm
 Nov 14 | @zacharysarah

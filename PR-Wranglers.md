@@ -45,7 +45,7 @@ Sep 19 |
 Sep 26 | @kbhawkey
 Oct 3  | @onlydole
 Oct 10 | KubeCon NA
-Oct 17 | @savitharaghunathan
+Oct 17 | 
 Oct 24 | 
 Oct 31 | @sftim
 Nov  7 | @tengqm

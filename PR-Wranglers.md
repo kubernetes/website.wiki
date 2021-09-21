@@ -41,7 +41,7 @@ Aug 22 | @sftim
 Aug 29 | @CelesteHorgan
 Sep 5  | 
 Sep 12 | @jimangel
-Sep 19 | 
+Sep 19 | @jimangel
 Sep 26 | @kbhawkey
 Oct 3  | @onlydole
 Oct 10 | KubeCon NA

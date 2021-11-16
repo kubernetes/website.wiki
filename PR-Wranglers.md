@@ -53,7 +53,7 @@ Nov 14 | @zacharysarah|
 Nov 21 | Thanksgiving |
 Nov 28 | @zparnold    |
 Dec 5  | @jimangel    |
-Dec 12 | @bradtopol  |
+Dec 12 | @bradtopol  | Chris Negus
 Dec 19 | Holiday   |
 Dec 26 | Holiday    |
 

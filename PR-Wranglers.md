@@ -1,4 +1,4 @@
-SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES) take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/participate/pr-wranglers/).
+SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES) take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/participate/pr-wranglers/). If you are interested in participating in our new PR wrangler shadow mentoring program please contact Brad Topol (@bradtopol) or one of the SIG Doc Chairs.
 
 ## 2021 Schedule Q1/Q2
 
@@ -53,7 +53,7 @@ Nov 14 | @zacharysarah|
 Nov 21 | Thanksgiving |
 Nov 28 | @zparnold    |
 Dec 5  | @jimangel    |
-Dec 12 | @bradtopol  | Chris Negus
+Dec 12 | @bradtopol  | @Chris Negus
 Dec 19 | Holiday   |
 Dec 26 | Holiday    |
 

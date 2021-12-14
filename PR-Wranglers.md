@@ -1,60 +1,59 @@
 SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES) take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/participate/pr-wranglers/). If you are interested in participating in our new PR wrangler shadow mentoring program please contact Brad Topol (@bradtopol) or one of the SIG Doc Chairs.
 
-## 2021 Schedule Q1/Q2
+## 2022 Schedule 
 
 Week | Approver | Shadow
 ---|---|---
-Jan 3 | @bradtopol |
-Jan 10 | @sftim.   |
-Jan 17 | @onlydole  |
-Jan 24 | @bradtopol |
-Jan 31 | @CelesteHorgan |
-Feb 7 | @irvifa |
-Feb 14 | @jimangel |
-Feb 21 | @kbarnard10 |
-Feb 28 | @kbhawkey |
-Mar 7 | @onlydole |
-Mar 14 | @CelesteHorgan |
-Mar 21 | @steveperry-53 |
-Mar 28 | @tengqm |
-Apr 4 | @zacharysarah |
-Apr 11 | @zparnold |
-Apr 18 | @kbhawkey |
-Apr 25 | @bradtopol |
-May 2 | KubeCon EU |
-May 9 | @savitharaghunathan |
-May 16 | @irvifa |
-May 23 | @jimangel |
-May 30 | @kbarnard10 |
-Jun 6  | @kbhawkey |
-Jun 13 | @onlydole |
-Jun 20 | @savitharaghunathan |
-Jun 27 | @sftim |
-Jul 4  | vacation |
-Jul 11 | @steveperry-53 |
-Jul 18 | @tengqm |
-Jul 25 | @zacharysarah |
-Aug 1  | @zparnold   |
-Aug 8  | @savitharaghunathan|
-Aug 15 | @bradtopol |
-Aug 22 | @sftim |
-Aug 29 | @CelesteHorgan |
-Sep 5  |                |
-Sep 12 | @jimangel    |
-Sep 19 | @jimangel    |
-Sep 26 | @kbhawkey    |
-Oct 3  | @onlydole    |
-Oct 10 | KubeCon NA   |
-Oct 17 |              |
-Oct 24 |              |
-Oct 31 | @sftim       |
-Nov  7 | @tengqm      |
-Nov 14 | @zacharysarah|
-Nov 21 | Thanksgiving |
-Nov 28 | @zparnold    |
-Dec 5  | @jimangel    |
-Dec 12 | @bradtopol  | @Chris Negus
-Dec 19 | Holiday   |
-Dec 26 | Holiday    |
+Jan 2 | @annajung |
+Jan 9 | @bradtopol | Whitney Lee
+Jan 16 | @divya-mohan0209 |
+Jan 23 | @sftim |
+Jan 30 | @jimangel |
+Feb 6 | @celestehorgan |
+Feb 13 | @jlbutler |
+Feb 20 | @tengqm |
+Feb 27 | @kbhawkey |
+Mar 6 | @onlydole |
+Mar 13 | @pi-victor |
+Mar 20 | @reylejano |
+Mar 27 | @savitharaghunathan |
+Apr 3 | @bradtopol |
+Apr 10 | @sftim |
+Apr 17 | @divya-mohan0209 |
+Apr 24 | @jimangel |
+May 1 |  @celestehorgan |
+May 8 |  @jlbutlr|
+May 15 | KubeCon EU|
+May 22 | @tengqm|
+May 29 | @bradtopol|
+Jun 5  | @onlydole|
+Jun 12 | @pi-victor|
+Jun 19 | @reylejano|
+Jun 26 | @savitharaghunathan|
+Jul 3  | vacation |
+Jul 10 | @kbhawkey|
+Jul 17 | @onlydole|
+Jul 31 | @pi-victor|
+Aug 7  |  TBD |
+Aug 14  | TBD|
+Aug 21 |  TBD|
+Aug 28 |  TBD|
+Sep 4  |  TBD   |
+Sep 11 |  TBD  |
+Sep 18 |  TBD |
+Sep 25 |  TBD  |
+Oct 2  |  TBD  |
+Oct 9 |   TBD |
+Oct 16 |  TBD  |
+Oct 23 | KubeCon NA   |
+Oct 30 | TBD     |
+Nov  6 | TBD    |
+Nov 13 | TBD |
+Nov 20 | Thanksgiving |
+Nov 27 | TBD    |
+Dec 4  | TBD  |
+Dec 11 | TBD  | 
+Dec 18 | Holiday    |
+Dec 25 | Holiday    |
 
 

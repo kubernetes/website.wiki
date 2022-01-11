@@ -7,7 +7,7 @@ Week | Approver | Shadow
 Jan 2 | @annajung |
 Jan 9 | @bradtopol | Whitney Lee
 Jan 16 | @divya-mohan0209 |
-Jan 23 | @sftim |
+Jan 23 | @sftim | Abbie
 Jan 30 | @jimangel |
 Feb 6 | @celestehorgan |
 Feb 13 | @jlbutler |

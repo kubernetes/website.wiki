@@ -8,7 +8,7 @@ Jan 2 | @annajung |
 Jan 9 | @bradtopol | Whitney Lee
 Jan 16 | @divya-mohan0209 | Avinash
 Jan 23 | @sftim | Abbie
-Jan 30 | @jimangel |
+Jan 30 | @jimangel | Vitthal Sai
 Feb 6 | @celestehorgan |
 Feb 13 | @jlbutler |
 Feb 20 | @tengqm |

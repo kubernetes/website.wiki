@@ -10,7 +10,7 @@ Jan 16 | @divya-mohan0209 | Avinash
 Jan 23 | @sftim | Abbie
 Jan 30 | @jimangel | Vitthal Sai
 Feb 6 | @celestehorgan |
-Feb 13 | @jlbutler |
+Feb 13 | @reylejano |
 Feb 20 | @tengqm |
 Feb 27 | @kbhawkey |
 Mar 6 | @onlydole |
@@ -22,7 +22,7 @@ Apr 10 | @sftim |
 Apr 17 | @divya-mohan0209 |
 Apr 24 | @jimangel |
 May 1 |  @celestehorgan |
-May 8 |  @jlbutlr|
+May 8 |  @reylejano|
 May 15 | KubeCon EU|
 May 22 | @tengqm|
 May 29 | @bradtopol|

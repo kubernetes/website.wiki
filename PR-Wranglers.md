@@ -14,9 +14,9 @@ Feb 13 | @reylejano |
 Feb 20 | @tengqm |
 Feb 27 | @kbhawkey |
 Mar 6 | @onlydole |
-Mar 13 | @pi-victor |
+Mar 13 | @zacharysarah |
 Mar 20 | @reylejano | Narendra Prabhu
-Mar 27 | @savitharaghunathan |
+Mar 27 | @reylejano |
 Apr 3 | @bradtopol |
 Apr 10 | @sftim |
 Apr 17 | @divya-mohan0209 |
@@ -27,13 +27,13 @@ May 15 | KubeCon EU|
 May 22 | @tengqm|
 May 29 | @bradtopol|
 Jun 5  | @onlydole|
-Jun 12 | @pi-victor|
+Jun 12 | @zacharysarah|
 Jun 19 | @reylejano|
-Jun 26 | @savitharaghunathan|
+Jun 26 | @Natali|
 Jul 3  | vacation |
 Jul 10 | @kbhawkey|
 Jul 17 | @onlydole|
-Jul 31 | @pi-victor|
+Jul 31 | @zacharysarah|
 Aug 7  |  TBD |
 Aug 14  | TBD|
 Aug 21 |  TBD|

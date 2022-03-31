@@ -20,7 +20,7 @@ Mar 27 | @reylejano |
 Apr 3 | @bradtopol |
 Apr 10 | @sftim |
 Apr 17 | @divya-mohan0209 |
-Apr 24 | @jimangel |
+Apr 24 | @jimangel | @climoiselle 
 May 1 |  @celestehorgan |
 May 8 |  @reylejano|
 May 15 | KubeCon EU|

@@ -26,7 +26,7 @@ May 8 |  @reylejano|
 May 15 | KubeCon EU|
 May 22 | @tengqm|
 May 29 | @bradtopol|
-Jun 5  | @onlydole|
+Jun 5  | @onlydole| @Nitish
 Jun 12 | @zacharysarah|
 Jun 19 | @reylejano|
 Jun 26 | @Natali|

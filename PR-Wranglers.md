@@ -28,7 +28,7 @@ May 22 | @tengqm|
 May 29 | @bradtopol|
 Jun 5  | @onlydole| @Nitish
 Jun 12 | @zacharysarah|
-Jun 19 | @reylejano|
+Jun 19 | @reylejano| @Tania Duggal
 Jun 26 | @Natali|
 Jul 3  | vacation |
 Jul 10 | @kbhawkey|

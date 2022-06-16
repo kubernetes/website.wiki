@@ -29,7 +29,7 @@ May 29 | @bradtopol|
 Jun 5  | @onlydole| @Nitish
 Jun 12 | @zacharysarah|
 Jun 19 | @reylejano| @Tania Duggal
-Jun 26 | @Natali|
+Jun 26 | @Natali| @Rishit Dagli
 Jul 3  | vacation |
 Jul 10 | @kbhawkey|
 Jul 17 | @onlydole|

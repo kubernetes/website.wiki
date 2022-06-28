@@ -31,7 +31,7 @@ Jun 12 | @zacharysarah|
 Jun 19 | @reylejano| @Tania Duggal
 Jun 26 | @Natali| @Rishit Dagli
 Jul 3  | vacation |
-Jul 10 | @kbhawkey|
+Jul 10 | @kbhawkey| @abh139
 Jul 17 | @onlydole|
 Jul 31 | @zacharysarah|
 Aug 7  |  TBD |

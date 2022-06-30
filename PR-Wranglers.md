@@ -27,7 +27,7 @@ May 15 | KubeCon EU|
 May 22 | @tengqm|
 May 29 | @bradtopol|
 Jun 5  | @onlydole| @Nitish
-Jun 12 | @zacharysarah|
+Jun 12 | @zacharysarah| @Nitish
 Jun 19 | @reylejano| @Tania Duggal
 Jun 26 | @Natali| @Rishit Dagli
 Jul 3  | vacation |

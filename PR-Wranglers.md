@@ -33,7 +33,7 @@ Jun 26 | @Natali| @Rishit Dagli
 Jul 3  | vacation |
 Jul 10 | @kbhawkey| @abh139
 Jul 17 | @onlydole|
-Jul 31 | @zacharysarah|
+Jul 31 | @zacharysarah| @dipankar
 Aug 7  |  TBD |
 Aug 14  | TBD|
 Aug 21 |  TBD|

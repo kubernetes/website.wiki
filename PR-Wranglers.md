@@ -34,25 +34,25 @@ Jul 3  | vacation |
 Jul 10 | @kbhawkey| @abh139
 Jul 17 | @onlydole|
 Jul 31 | @zacharysarah| @dipankar
-Aug 7  |  TBD |
-Aug 14  | TBD|
-Aug 21 |  TBD|
-Aug 28 |  TBD|
-Sep 4  |  TBD   |
-Sep 11 |  TBD  |
-Sep 18 |  TBD |
-Sep 25 |  TBD  |
-Oct 2  |  TBD  |
-Oct 9 |   TBD |
-Oct 16 |  TBD  |
+Aug 7  | @annajung|
+Aug 14  | @bradtopol|
+Aug 21 |  @celestehorgan|
+Aug 28 |  @divya-mohan0209|
+Sep 4  |  @jimangel  |
+Sep 11 |  @jlbutler  |
+Sep 18 |  @kbhawkey |
+Sep 25 |  @kcmartin |
+Oct 2  |  @natalisucks  |
+Oct 9 |   @onlydole |
+Oct 16 |  @pi-victor  |
 Oct 23 | KubeCon NA   |
-Oct 30 | TBD     |
-Nov  6 | TBD    |
-Nov 13 | TBD |
+Oct 30 | @reylejano     |
+Nov  6 | @savitharaghunathan    |
+Nov 13 | @sftim |
 Nov 20 | Thanksgiving |
-Nov 27 | TBD    |
-Dec 4  | TBD  |
-Dec 11 | TBD  | 
+Nov 27 | @tengqm    |
+Dec 4  | @zacharysarah  |
+Dec 11 | @annajung  | 
 Dec 18 | Holiday    |
 Dec 25 | Holiday    |
 

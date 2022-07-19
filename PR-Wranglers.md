@@ -32,7 +32,7 @@ Jun 19 | @reylejano| @Tania Duggal
 Jun 26 | @Natali| @Rishit Dagli
 Jul 3  | vacation |
 Jul 10 | @kbhawkey| @abh139
-Jul 17 | @onlydole|
+Jul 17 | @onlydole| @Rishit Dagli
 Jul 31 | @zacharysarah| @dipankar
 Aug 7  | @annajung|
 Aug 14  | @bradtopol|

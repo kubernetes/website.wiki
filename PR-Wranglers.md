@@ -39,7 +39,7 @@ Aug 14  | @bradtopol|
 Aug 21 |  @celestehorgan|
 Aug 28 |  @divya-mohan0209| Abhishek
 Sep 4  |  @jimangel  |
-Sep 11 |  @jlbutler  |
+Sep 11 |  @zacharysarah  |
 Sep 18 |  @kbhawkey |
 Sep 25 |  @kcmartin |
 Oct 2  |  @natalisucks  |
@@ -47,7 +47,7 @@ Oct 9 |   @onlydole |
 Oct 16 |  @pi-victor  |
 Oct 23 | KubeCon NA   |
 Oct 30 | @reylejano     |
-Nov  6 | @savitharaghunathan    |
+Nov  6 | @jimangel    |
 Nov 13 | @sftim |
 Nov 20 | Thanksgiving |
 Nov 27 | @tengqm    |

@@ -36,7 +36,7 @@ Jul 17 | @onlydole| @Rishit Dagli
 Jul 31 | @zacharysarah| @dipankar
 Aug 7  | @annajung|
 Aug 14  | @bradtopol| @Aman Sarraf
-Aug 21 |  @reylejano|
+Aug 21 |  @reylejano| @Aman Sarraf
 Aug 28 |  @divya-mohan0209| Abhishek
 Sep 4  |  @jimangel  |
 Sep 11 |  @zacharysarah  |

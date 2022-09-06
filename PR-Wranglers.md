@@ -39,7 +39,7 @@ Aug 14  | @bradtopol| @Aman Sarraf
 Aug 21 |  @reylejano| @Aman Sarraf
 Aug 28 |  @divya-mohan0209| Abhishek
 Sep 4  |  @jimangel  |
-Sep 11 |  @zacharysarah  |
+Sep 11 |  @zacharysarah  | @mtardy
 Sep 18 |  @kbhawkey |
 Sep 25 |  @kcmartin |
 Oct 2  |  @natalisucks  |

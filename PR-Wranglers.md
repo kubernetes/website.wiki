@@ -39,8 +39,8 @@ Aug 14  | @bradtopol| @Aman Sarraf
 Aug 21 |  @reylejano| @Aman Sarraf
 Aug 28 |  @divya-mohan0209| Abhishek
 Sep 4  |  @jimangel  |
-Sep 11 |  @zacharysarah  | @mtardy
-Sep 18 |  @kbhawkey |
+Sep 11 |  @zacharysarah  | 
+Sep 18 |  @kbhawkey | @mtardy
 Sep 25 |  @kcmartin |
 Oct 2  |  @natalisucks  |
 Oct 9 |   @onlydole |
@@ -51,7 +51,7 @@ Nov  6 | @jimangel    |
 Nov 13 | @sftim |
 Nov 20 | Thanksgiving |
 Nov 27 | @tengqm    |
-Dec 4  | @zacharysarah  |
+Dec 4  | @nate-double-u  |
 Dec 11 | @annajung  | 
 Dec 18 | Holiday    |
 Dec 25 | Holiday    |

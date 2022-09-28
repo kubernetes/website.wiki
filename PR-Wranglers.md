@@ -41,7 +41,7 @@ Aug 28 |  @divya-mohan0209| Abhishek
 Sep 4  |  @jimangel  |
 Sep 11 |  @zacharysarah  | 
 Sep 18 |  @kbhawkey | @mtardy
-Sep 25 |  @kcmartin |
+Sep 25 |  @kcmartin | @rolfedh
 Oct 2  |  @natalisucks  |
 Oct 9 |   @onlydole |
 Oct 16 |  @pi-victor  |

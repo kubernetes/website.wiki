@@ -44,7 +44,7 @@ Sep 18 |  @kbhawkey | @mtardy
 Sep 25 |  @kcmartin | @rolfedh
 Oct 2  |  @natalisucks  |
 Oct 9 |   @onlydole |
-Oct 16 |  @pi-victor  |
+Oct 16 |  @reylejano |
 Oct 23 | KubeCon NA   |
 Oct 30 | @reylejano     |
 Nov  6 | @jimangel    |

@@ -46,13 +46,13 @@ Oct 2  |  @natalisucks  |
 Oct 9 |   @onlydole |
 Oct 16 |  @reylejano | @nate-double-u
 Oct 23 | KubeCon NA   |
-Oct 30 | @reylejano     |
+Oct 30 | @nate-double-u     |
 Nov  6 | @jimangel    |
 Nov 13 | @sftim |
 Nov 20 | Thanksgiving |
 Nov 27 | @tengqm    |
-Dec 4  | @nate-double-u  |
-Dec 11 | @annajung  | 
+Dec 4  | @annajung  |
+Dec 11 | @reylejano  | 
 Dec 18 | Holiday    |
 Dec 25 | Holiday    |
 

@@ -8,52 +8,52 @@ Jan 1 | @sftim |
 Jan 8 | @natalisucks | 
 Jan 15 | @divya-mohan0209 |
 Jan 22 | @nate-double-u |
-Jan 29 | @jimangel |
-Feb 5 | @annajung |
-Feb 12 | @reylejano |
-Feb 19 | @tengqm |
-Feb 26 | @kbhawkey |
-Mar 5 | @onlydole |
-Mar 12 | @bradtopol |
-Mar 19 | @sftim| 
-Mar 26 | @natalisucks |
-Apr 2 | @divya-mohan0209 |
-Apr 9 | @nate-double-u |
+Jan 29 | @annajung |
+Feb 5 | @reylejano |
+Feb 12 | @tengqm |
+Feb 19 | @kbhawkey |
+Feb 26 | @onlydole |
+Mar 5 | @bradtopol |
+Mar 12 | @sftim |
+Mar 19 | @natalisucks | 
+Mar 26 | @divya-mohan0209 |
+Apr 2 | @nate-double-u |
+Apr 9 | @annajung |
 Apr 16 | KubeCon EU |
-Apr 23 | @jimangel | 
-Apr 30 | @annajung  |
-May 7 |  @reylejano|
-May 14 | @tengqm |
-May 21 | @kbhawkey |
-May 28 | @bradtopol|
-Jun 4  | @onlydole| 
-Jun 11 | @sftim| 
-Jun 18 | @natalisucks| 
-Jun 25 | @divya-mohan0209| 
-Jul 2  | @nate-double-u |
-Jul 9 | @jimangel| 
-Jul 16 | @annajung | 
-Jul 23 | @reylejano |
-Jul 30 | @kbhawkey | 
-Aug 6  | @tengqm |
-Aug 13  | @onlydole | 
-Aug 20 | @sftim | 
-Aug 27 | @natalisucks |
-Sep 3  |  @divya-mohan0209  |
-Sep 10 |  @nate-double-u | 
-Sep 17 | @jimangel  | 
-Sep 24 | @annajung  | 
-Oct 1  |  @reylejano  |
-Oct 8 |  @kbhawkey  |
-Oct 15 | @bradtopol  | 
-Oct 29 |  @onlydole  |
+Apr 23 | @reylejano | 
+Apr 30 | @tengqm  |
+May 7 | @kbhawkey |
+May 14 | @bradtopol |
+May 21 | @onlydole |
+May 28 | @sftim|
+Jun 4  | @natalisucks | 
+Jun 11 |@divya-mohan0209 | 
+Jun 18 |@nate-double-u | 
+Jun 25 |@annajung | 
+Jul 2  | @reylejano |
+Jul 9 | @kbhawkey | 
+Jul 16 | @tengqm | 
+Jul 23 | @onlydole |
+Jul 30 | @sftim | 
+Aug 6  | @natalisucks |
+Aug 13  | @divya-mohan0209 | 
+Aug 20 | @nate-double-u | 
+Aug 27 | @annajung |
+Sep 3  | @reylejano   |
+Sep 10 |  @kbhawkey | 
+Sep 17 | @bradtopol  | 
+Sep 24 | @onlydole  | 
+Oct 1  |   @sftim   |
+Oct 8 |  @tengqm  |
+Oct 15 | @onlydole  | 
+Oct 29 |  @natalisucks  |
 Nov 5 | KubeCon NA     |
-Nov 12 | @sftim    |
+Nov 12 |  @divya-mohan0209 |
 Nov 19 | Thanksgiving|
-Nov 26 | @tengqm |
-Dec 3 |  @onlydole   |
-Dec 10  | @natalisucks  |
-Dec 17 | @divya-mohan0209  | 
+Nov 26 | @nate-double-u |
+Dec 3 |  @annajung   |
+Dec 10  | @reylejano  |
+Dec 17 | @kbhawkey  | 
 Dec 18 | Holiday    |
 Dec 25 | Holiday    |
 

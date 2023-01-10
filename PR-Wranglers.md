@@ -57,13 +57,5 @@ Dec 17 | @kbhawkey  |
 Dec 18 | Holiday    |
 Dec 25 | Holiday    |
 
-## 2022 Schedule 
-
-Week | Approver | Shadow
----|---|---
-Dec 4  | @annajung  |
-Dec 11 |  @reylejano  | 
-Dec 18 | Holiday    |
-Dec 25 | Holiday    |
 
 

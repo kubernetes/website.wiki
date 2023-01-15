@@ -6,7 +6,7 @@ Week | Approver | Shadow
 ---|---|---
 Jan 1 | @sftim |
 Jan 8 | @natalisucks | 
-Jan 15 | @divya-mohan0209 |
+Jan 15 | @divya-mohan0209 | @nitish
 Jan 22 | @nate-double-u |
 Jan 29 | @annajung |
 Feb 5 | @reylejano |

@@ -9,7 +9,7 @@ Jan 8 | @natalisucks |
 Jan 15 | @divya-mohan0209 | @nitish
 Jan 22 | @nate-double-u | @reveurguy
 Jan 29 | @annajung |
-Feb 5 | @reylejano | @krol
+Feb 5 | @reylejano | @krol3
 Feb 12 | @tengqm |
 Feb 19 | @kbhawkey |
 Feb 26 | @onlydole |

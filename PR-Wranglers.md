@@ -16,7 +16,7 @@ Feb 26 | @onlydole |
 Mar 5 | @bradtopol |
 Mar 12 | @sftim |
 Mar 19 | @natalisucks | 
-Mar 26 | @divya-mohan0209 |
+Mar 26 | @divya-mohan0209 | @rgunaseknokia
 Apr 2 | @nate-double-u |
 Apr 9 | @annajung |
 Apr 16 | KubeCon EU |

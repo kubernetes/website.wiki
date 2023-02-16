@@ -12,7 +12,7 @@ Jan 29 | @annajung |
 Feb 5 | @reylejano | @krol3
 Feb 12 | @tengqm |
 Feb 19 | @kbhawkey |
-Feb 26 | @onlydole | @tucktuck9
+Feb 26 | @onlydole | @tucktuck9 @reetasingh
 Mar 5 | @bradtopol |
 Mar 12 | @sftim |
 Mar 19 | @natalisucks | 

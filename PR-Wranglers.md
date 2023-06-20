@@ -34,7 +34,7 @@ Jul 2  | @reylejano |
 Jul 9 | @kbhawkey | 
 Jul 16 | @tengqm | 
 Jul 23 | @onlydole |
-Jul 30 | @sftim | 
+Jul 30 | @sftim | @stormqueen1990
 Aug 6  | @natalisucks |
 Aug 13  | @divya-mohan0209 | 
 Aug 20 | @nate-double-u | 

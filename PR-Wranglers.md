@@ -41,7 +41,7 @@ Aug 20 | @nate-double-u |
 Aug 27 | @annajung |
 Sep 3  | @reylejano   |
 Sep 10 |  @kbhawkey | 
-Sep 17 | @bradtopol  | 
+Sep 17 | @reylejano  | 
 Sep 24 | @onlydole  | 
 Oct 1  |   @sftim   |
 Oct 8 |  @tengqm  |

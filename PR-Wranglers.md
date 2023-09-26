@@ -42,7 +42,7 @@ Aug 27 | @annajung |
 Sep 3  | @reylejano   |
 Sep 10 |  @kbhawkey | 
 Sep 17 | @reylejano  | @Anshroshan
-Sep 24 | @onlydole  | 
+Sep 24 | @onlydole  | @fykaa
 Oct 1  |   @sftim   |
 Oct 8 |  @tengqm  |
 Oct 15 | @onlydole  | 

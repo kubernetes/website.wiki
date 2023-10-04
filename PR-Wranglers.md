@@ -44,7 +44,7 @@ Sep 10 |  @kbhawkey |
 Sep 17 | @reylejano  | @Anshroshan
 Sep 24 | @onlydole  | @fykaa
 Oct 1  |   @sftim   | @Gauravpadam
-Oct 8 |  @tengqm  |
+Oct 8 |  @tengqm  | @Affan-7
 Oct 15 | @onlydole  | 
 Oct 29 |  @natalisucks  |
 Nov 5 | KubeCon NA     |

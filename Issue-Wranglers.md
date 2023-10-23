@@ -1,0 +1,61 @@
+In order to reduce the onus on formal approvers and reviewers, SIG Docs community members take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/participate/pr-wranglers/). If you are interested in participating in our new PR wrangler shadow mentoring program please contact one of the SIG Doc Chairs.
+
+## 2024 Schedule 
+
+Week | Issue Wrangler
+---|---
+Jan 7 | 
+Jan 14 |  
+Jan 21 |  
+Jan 28 | 
+Feb 4 | 
+Feb 11 | 
+Feb 18 |
+Feb 25 |
+Mar 3 | 
+Mar 10 | 
+Mar 17 | 
+Mar 24 | 
+Mar 31 | 
+Apr 7 | 
+Apr 14 | 
+Apr 21 | 
+Apr 28 | 
+May 5 | 
+May 12 |
+May 19 |
+May 26 | 
+Jun 2 | 
+Jun 9  | 
+Jun 16 |
+Jun 23 |
+Jun 30 |
+Jul 7 |
+Jul 14| 
+Jul 21 | 
+Jul 28 | 
+Aug 4 |
+Aug 11 |
+Aug 18 |
+Aug 25 |
+Sep 1 |
+Sep 8  |
+Sep 15 |
+Sep 22 | 
+Sep 29 | 
+Oct 6  |
+Oct 13 |
+Oct 20 |  
+Oct 27 |    
+Nov 3 |      
+Nov 10 |   
+Nov 17 | 
+Nov 24 |  
+Dec 1 |    
+Dec 8  |   
+Dec 15 |  
+Dec 22 | Holiday
+Dec 29 | Holiday
+
+
+

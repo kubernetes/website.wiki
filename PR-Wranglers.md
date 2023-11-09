@@ -48,7 +48,7 @@ Oct 8 |  @tengqm  | @Affan-7, @aj11anuj
 Oct 15 | @onlydole  | 
 Oct 29 |  @natalisucks  |
 Nov 5 | KubeCon NA     |
-Nov 12 |  @divya-mohan0209 |
+Nov 12 |  @divya-mohan0209 | @aj11anuj
 Nov 19 | Thanksgiving|
 Nov 26 | @nate-double-u |
 Dec 3 |  @annajung   |

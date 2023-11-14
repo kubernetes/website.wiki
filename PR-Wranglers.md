@@ -50,7 +50,7 @@ Oct 29 |  @natalisucks  |
 Nov 5 | KubeCon NA     |
 Nov 12 |  @divya-mohan0209 | @aj11anuj
 Nov 19 | Thanksgiving|
-Nov 26 | @nate-double-u |
+Nov 26 | @nate-double-u | @satyampsoni
 Dec 3 |  @annajung   |
 Dec 10  | @reylejano  |
 Dec 17 | @kbhawkey  | 

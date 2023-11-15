@@ -1,4 +1,4 @@
-In order to reduce the onus on formal approvers and reviewers, SIG Docs community members take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/participate/pr-wranglers/). If you are interested in participating in our new PR wrangler shadow mentoring program please contact one of the SIG Doc Chairs.
+In order to reduce the onus on formal approvers and reviewers, SIG Docs community members take regular turns as the PR wrangler for the repository. For an overview of the Issue wrangler role, see the [Issue Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/participate/issue-wrangler). If you are interested in nominating yourself for the next year, please contact one of the SIG Docs chairs.
 
 ## 2024 Schedule 
 

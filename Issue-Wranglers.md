@@ -5,17 +5,17 @@ In order to reduce the onus on formal approvers and reviewers, SIG Docs communit
 Week | Issue Wrangler
 ---|---
 Jan 7 | 
-Jan 14 |  
+Jan 14 |  @dipesh-rawat
 Jan 21 |  
 Jan 28 | @a11anuj
 Feb 4 | 
-Feb 11 | 
+Feb 11 | @dipesh-rawat
 Feb 18 |
-Feb 25 | 
+Feb 25 | @dipesh-rawat
 Mar 3 | 
 Mar 10 | 
-Mar 17 | 
-Mar 24 | 
+Mar 17 | KubeCon EU
+Mar 24 |  
 Mar 31 | 
 Apr 7 | 
 Apr 14 | 

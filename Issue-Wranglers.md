@@ -13,7 +13,7 @@ Feb 11 | @dipesh-rawat
 Feb 18 |
 Feb 25 | @dipesh-rawat
 Mar 3 | 
-Mar 10 | 
+Mar 10 | @Princesso
 Mar 17 | KubeCon EU
 Mar 24 |  
 Mar 31 | 

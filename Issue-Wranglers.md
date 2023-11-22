@@ -6,7 +6,7 @@ Week | Issue Wrangler
 ---|---
 Jan 7 | 
 Jan 14 |  @dipesh-rawat
-Jan 21 |  
+Jan 21 |  @sreeram-venkitesh
 Jan 28 | @a11anuj
 Feb 4 | 
 Feb 11 | @dipesh-rawat

@@ -107,8 +107,8 @@ Oct 21 |  @natalisucks  |
 Oct 28 | @divya-mohan0209  |
 Nov 4 |  @mickeyboxell  |
 Nov 11 | KubeCon NA  |
-Nov 18 | U.S. Thanksgiving  |
-Nov 25 |  @nate-double-u  |
+Nov 18 | @nate-double-u  |
+Nov 25 |  U.S. Thanksgiving  |
 Dec 2 | @annajung  |
 Dec 9 | @reylejano  | 
 Dec 16 | @onlydole  |

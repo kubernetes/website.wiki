@@ -90,7 +90,7 @@ Jun 24 | @annajung |
 Jul 1 | @reylejano |
 Jul 8 | @kbhawkey | 
 Jul 15 | @tengqm | 
-Jul 22 | @onlydole |
+Jul 22 | @mickeyboxell |
 Jul 29 | @sftim |
 Aug 5 | @natalisucks |
 Aug 12 | @divya-mohan0209 | 
@@ -105,7 +105,7 @@ Oct 7 |  @tengqm  |
 Oct 14 | @onlydole  | 
 Oct 21 |  @natalisucks  |
 Oct 28 | @divya-mohan0209  |
-Nov 4 |  @divya-mohan0209  |
+Nov 4 |  @mickeyboxell  |
 Nov 11 | KubeCon NA  |
 Nov 18 | U.S. Thanksgiving  |
 Nov 25 |  @nate-double-u  |

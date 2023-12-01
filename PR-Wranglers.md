@@ -57,5 +57,60 @@ Dec 17 | @kbhawkey  |
 Dec 18 | Holiday    |
 Dec 25 | Holiday    |
 
+## 2024 Schedule 
 
-
+Week | Approver | Shadow
+---|---|---
+Jan 1 | @sftim |
+Jan 8 | @natalisucks | 
+Jan 15 | @divya-mohan0209 |
+Jan 22 | @nate-double-u |
+Jan 29 | @annajung |
+Feb 5 | @reylejano |
+Feb 12 | @tengqm |
+Feb 19 | @kbhawkey |
+Feb 26 | @onlydole | 
+Mar 4 | @mickeyboxell |
+Mar 11 | @sftim |
+Mar 18 | KubeCon EU | 
+Mar 25 | @natalisucks |
+Apr 1 | @divya-mohan0209 |
+Apr 8 | @nate-double-u |
+Apr 15 | @annajung |
+Apr 22 | @reylejano | 
+Apr 29 | @tengqm  |
+May 6 | @kbhawkey |
+May 13 | @mickeyboxell |
+May 21 | @onlydole |
+May 27 | @sftim|
+Jun 3 | @natalisucks | 
+Jun 10 | @divya-mohan0209 |
+Jun 17 | @nate-double-u |
+Jun 24 | @annajung | 
+Jul 1 | @reylejano |
+Jul 8 | @kbhawkey | 
+Jul 15 | @tengqm | 
+Jul 22 | @onlydole |
+Jul 29 | @sftim |
+Aug 5 | @natalisucks |
+Aug 12 | @divya-mohan0209 | 
+Aug 19 | @nate-double-u | 
+Aug 26 | @annajung |
+Sep 2 | @reylejano   |
+Sep 9 |  @kbhawkey | 
+Sep 16 | @reylejano  |
+Sep 23 | @onlydole  |
+Sep 30 | @sftim   |
+Oct 7 |  @tengqm  |
+Oct 14 | @onlydole  | 
+Oct 21 |  @natalisucks  |
+Oct 28 | @divya-mohan0209  |
+Nov 4 |  @divya-mohan0209  |
+Nov 11 | KubeCon NA  |
+Nov 18 | U.S. Thanksgiving  |
+Nov 25 |  @nate-double-u  |
+Dec 2 | @annajung  |
+Dec 9 | @reylejano  | 
+Dec 16 | @onlydole  |
+Dec 23 | Holiday    |
+Dec 30 | Holiday    |

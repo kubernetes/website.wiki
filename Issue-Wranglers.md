@@ -4,15 +4,15 @@ In order to reduce the onus on formal approvers and reviewers, SIG Docs communit
 
 Week | Issue Wrangler
 ---|---
-Jan 7 | 
+Jan 7 | @natalisucks
 Jan 14 |  @dipesh-rawat
 Jan 21 |  @sreeram-venkitesh
 Jan 28 | @a11anuj
-Feb 4 | 
+Feb 4 |  @divya-mohan0209
 Feb 11 | @dipesh-rawat
 Feb 18 | @sreeram-venkitesh
 Feb 25 | @dipesh-rawat
-Mar 3 | 
+Mar 3 | @reylejano
 Mar 10 | @Princesso
 Mar 17 | KubeCon EU
 Mar 24 |  

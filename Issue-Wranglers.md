@@ -15,47 +15,45 @@ Feb 25 | @dipesh-rawat
 Mar 3 | @reylejano
 Mar 10 | @Princesso
 Mar 17 | KubeCon EU
-Mar 24 |  
-Mar 31 | 
-Apr 7 | 
+Mar 24 | @a-mccarthy 
+Mar 31 | @celestehorgan
+Apr 7 | @natalisucks
 Apr 14 | 
 Apr 21 | 
 Apr 28 | 
-May 5 | 
+May 5 | @divya-mohan0209
 May 12 |
 May 19 |
 May 26 | 
-Jun 2 | 
+Jun 2 | @reylejano
 Jun 9  | 
 Jun 16 |
-Jun 23 |
-Jun 30 |
-Jul 7 |
+Jun 23 | @a-mccarthy
+Jun 30 | @celestehorgan
+Jul 7 | @natalisucks
 Jul 14| 
 Jul 21 | 
 Jul 28 | 
-Aug 4 |
+Aug 4 | @divya-mohan0209
 Aug 11 |
 Aug 18 |
 Aug 25 |
-Sep 1 |
+Sep 1 | @reylejano
 Sep 8  |
 Sep 15 |
-Sep 22 | 
-Sep 29 | 
-Oct 6  |
+Sep 22 | @a-mccarthy
+Sep 29 | @celestehorgan
+Oct 6  | @natalisucks
 Oct 13 |
 Oct 20 |  
 Oct 27 |    
-Nov 3 |      
+Nov 3 | @divya-mohan0209
 Nov 10 |   
 Nov 17 | 
 Nov 24 |  
-Dec 1 |    
+Dec 1 | @reylejano
 Dec 8  |   
 Dec 15 |  
 Dec 22 | Holiday
 Dec 29 | Holiday
-
-
 

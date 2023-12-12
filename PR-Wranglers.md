@@ -61,56 +61,55 @@ Dec 25 | Holiday    |
 
 Week | Approver | Shadow
 ---|---|---
-Jan 1 | @sftim |
-Jan 8 | @natalisucks | 
-Jan 15 | @divya-mohan0209 |
-Jan 22 | @nate-double-u |
-Jan 29 | @annajung |
-Feb 5 | @reylejano |
-Feb 12 | @tengqm |
-Feb 19 | @kbhawkey |
-Feb 26 | @onlydole | 
-Mar 4 | @mickeyboxell |
-Mar 11 | @sftim |
-Mar 18 | KubeCon EU | 
-Mar 25 | @natalisucks |
-Apr 1 | @divya-mohan0209 |
-Apr 8 | @nate-double-u |
-Apr 15 | @annajung |
+Jan 7 | @sftim |
+Jan 14 | @natalisucks | 
+Jan 21 | @divya-mohan0209 |
+Jan 28 | @nate-double-u |
+Feb 4 | @annajung |
+Feb 11 | @reylejano |
+Feb 18 | @tengqm |
+Feb 25 | @kbhawkey |
+Mar 3 | @onlydole | 
+Mar 10 | @sftim |
+Mar 17 | KubeCon EU | 
+Mar 24 | @natalisucks |
+Mar 31 | @divya-mohan0209 |
+Apr 7 | @nate-double-u |
+Apr 14 | @annajung |
 Apr 22 | @reylejano | 
-Apr 29 | @tengqm  |
-May 6 | @kbhawkey |
-May 13 | @mickeyboxell |
-May 21 | @onlydole |
-May 27 | @sftim|
-Jun 3 | @natalisucks | 
-Jun 10 | @divya-mohan0209 |
-Jun 17 | @nate-double-u |
-Jun 24 | @annajung | 
-Jul 1 | @reylejano |
-Jul 8 | @kbhawkey | 
-Jul 15 | @tengqm | 
-Jul 22 | @mickeyboxell |
-Jul 29 | @sftim |
-Aug 5 | @natalisucks |
-Aug 12 | @divya-mohan0209 | 
-Aug 19 | @nate-double-u | 
-Aug 26 | @annajung |
-Sep 2 | @reylejano   |
-Sep 9 |  @kbhawkey | 
-Sep 16 | @reylejano  |
-Sep 23 | @onlydole  |
-Sep 30 | @sftim   |
-Oct 7 |  @tengqm  |
-Oct 14 | @onlydole  | 
-Oct 21 |  @natalisucks  |
-Oct 28 | @divya-mohan0209  |
-Nov 4 |  @mickeyboxell  |
-Nov 11 | KubeCon NA  |
-Nov 18 | @nate-double-u  |
-Nov 25 |  U.S. Thanksgiving  |
-Dec 2 | @annajung  |
-Dec 9 | @reylejano  | 
-Dec 16 | @onlydole  |
-Dec 23 | Holiday    |
-Dec 30 | Holiday    |
+Apr 28 | @tengqm  |
+May 5 | @kbhawkey |
+May 12 | @mickeyboxell |
+May 19 | @onlydole |
+May 26 | @sftim |
+Jun 2 | @natalisucks | 
+Jun 9 | @divya-mohan0209 |
+Jun 16 | @nate-double-u |
+Jun 23 | @annajung | 
+Jun 30 | @reylejano |
+Jul 7 | @kbhawkey | 
+Jul 14 | @tengqm | 
+Jul 21 | @mickeyboxell |
+Jul 28 | @sftim |
+Aug 4 | @natalisucks |
+Aug 11 | @divya-mohan0209 | 
+Aug 18 | @nate-double-u | 
+Aug 25 | @annajung |
+Sep 1 | @reylejano   |
+Sep 8 |  @kbhawkey | 
+Sep 15 | @reylejano  |
+Sep 22 | @onlydole  |
+Sep 29 | @sftim   |
+Oct 6 |  @tengqm  |
+Oct 13 | @onlydole  | 
+Oct 20 |  @natalisucks  |
+Oct 27 | @divya-mohan0209  |
+Nov 3 |  @mickeyboxell  |
+Nov 10 | KubeCon NA  |
+Nov 17 | @nate-double-u  |
+Nov 24 |  U.S. Thanksgiving  |
+Dec 1 | @annajung  |
+Dec 8 | @reylejano  | 
+Dec 15 | @onlydole  |
+Dec 22 | Holiday    |
+Dec 29 | Holiday    |

@@ -18,11 +18,11 @@ Mar 17 | KubeCon EU
 Mar 24 | @a-mccarthy 
 Mar 31 | @celestehorgan
 Apr 7 | @natalisucks
-Apr 14 | 
+Apr 14 | @Gauravpadam
 Apr 21 | 
 Apr 28 | 
 May 5 | @divya-mohan0209
-May 12 |
+May 12 | @Gauravpadam
 May 19 |
 May 26 | 
 Jun 2 | @reylejano

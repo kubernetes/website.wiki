@@ -5,7 +5,7 @@ SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_AL
 Week | Approver | Shadow
 ---|---|---
 Jan 7 | @sftim | @Princesso
-Jan 14 | @natalisucks | 
+Jan 14 | @natalisucks | @mickeyboxell
 Jan 21 | @divya-mohan0209 |
 Jan 28 | @nate-double-u |
 Feb 4 | @annajung |

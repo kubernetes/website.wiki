@@ -7,7 +7,7 @@ Week | Approver | Shadow
 Jan 7 | @sftim | @Princesso
 Jan 14 | @natalisucks | @mickeyboxell
 Jan 21 | @divya-mohan0209 | @Princesso
-Jan 28 | @nate-double-u |
+Jan 28 | @nate-double-u | @niranjandarshann
 Feb 4 | @annajung |
 Feb 11 | @reylejano |
 Feb 18 | @tengqm |

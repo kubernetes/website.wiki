@@ -18,7 +18,7 @@ Mar 17 | KubeCon EU |
 Mar 24 | @natalisucks |
 Mar 31 | @divya-mohan0209 | @satyampsoni
 Apr 7 | @nate-double-u |
-Apr 14 | @annajung |
+Apr 14 | @celestehorgan |
 Apr 22 | @reylejano | 
 Apr 28 | @tengqm  |
 May 5 | @kbhawkey |
@@ -28,7 +28,7 @@ May 26 | @sftim |
 Jun 2 | @natalisucks | 
 Jun 9 | @divya-mohan0209 |
 Jun 16 | @nate-double-u |
-Jun 23 | @annajung | 
+Jun 23 | @celestehorgan | 
 Jun 30 | @reylejano |
 Jul 7 | @kbhawkey | 
 Jul 14 | @tengqm | 
@@ -37,7 +37,7 @@ Jul 28 | @sftim |
 Aug 4 | @natalisucks |
 Aug 11 | @divya-mohan0209 | 
 Aug 18 | @nate-double-u | 
-Aug 25 | @annajung |
+Aug 25 | @celestehorgan |
 Sep 1 | @reylejano   |
 Sep 8 |  @kbhawkey | 
 Sep 15 | @reylejano  |
@@ -51,7 +51,7 @@ Nov 3 |  @mickeyboxell  |
 Nov 10 | KubeCon NA  |
 Nov 17 | @nate-double-u  |
 Nov 24 |  U.S. Thanksgiving  |
-Dec 1 | @annajung  |
+Dec 1 | @celestehorgan  |
 Dec 8 | @reylejano  | 
 Dec 15 | @dipesh-rawat  |
 Dec 22 | Holiday    |

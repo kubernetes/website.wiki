@@ -26,7 +26,7 @@ May 12 | @mickeyboxell |
 May 19 | @dipesh-rawat |
 May 26 | @sftim |
 Jun 2 | @natalisucks | 
-Jun 9 | @divya-mohan0209 |
+Jun 9 | @divya-mohan0209 | @rudrakshkarpe
 Jun 16 | @nate-double-u |
 Jun 23 | @celestehorgan | 
 Jun 30 | @reylejano |

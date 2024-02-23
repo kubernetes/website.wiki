@@ -13,7 +13,7 @@ Feb 11 | @reylejano | @Princesso
 Feb 18 | @tengqm |
 Feb 25 | @kbhawkey |
 Mar 3 | @dipesh-rawat | 
-Mar 10 | @sftim |
+Mar 10 | @sftim | @rudrakshkarpe
 Mar 17 | KubeCon EU | 
 Mar 24 | @natalisucks |
 Mar 31 | @divya-mohan0209 | @satyampsoni

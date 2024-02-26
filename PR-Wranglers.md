@@ -11,8 +11,8 @@ Jan 28 | @nate-double-u | @niranjandarshann
 Feb 4 | @annajung |
 Feb 11 | @reylejano | @Princesso
 Feb 18 | @tengqm |
-Feb 25 | @kbhawkey |
-Mar 3 | @dipesh-rawat | 
+Feb 25 | @kbhawkey | @niranjandarshann
+Mar 3 | @dipesh-rawat | @niranjandarshann
 Mar 10 | @sftim | @rudrakshkarpe
 Mar 17 | KubeCon EU | 
 Mar 24 | @natalisucks |

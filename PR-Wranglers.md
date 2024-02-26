@@ -15,7 +15,7 @@ Feb 25 | @kbhawkey | @niranjandarshann
 Mar 3 | @dipesh-rawat | @niranjandarshann
 Mar 10 | @sftim | @rudrakshkarpe
 Mar 17 | KubeCon EU | 
-Mar 24 | @natalisucks |
+Mar 24 | @natalisucks | @AmarNathChary
 Mar 31 | @divya-mohan0209 | @satyampsoni
 Apr 7 | @nate-double-u |
 Apr 14 | @celestehorgan |

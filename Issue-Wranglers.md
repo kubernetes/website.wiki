@@ -20,24 +20,24 @@ Mar 31 | @celestehorgan
 Apr 7 | @natalisucks
 Apr 14 | @Gauravpadam
 Apr 21 | @niranjandarshann
-Apr 28 | 
+Apr 28 | @dipesh-rawat
 May 5 | @divya-mohan0209
 May 12 | @Gauravpadam
-May 19 |
-May 26 | 
+May 19 | @dipesh-rawat
+May 26 | @natalisucks
 Jun 2 | @reylejano
-Jun 9  | 
-Jun 16 |
+Jun 9  | @divya-mohan0209
+Jun 16 | @dipesh-rawat
 Jun 23 | @a-mccarthy
 Jun 30 | @celestehorgan
 Jul 7 | @natalisucks
-Jul 14| 
-Jul 21 | 
-Jul 28 | 
+Jul 14| @dipesh-rawat
+Jul 21 | @reylejano
+Jul 28 | @dipesh-rawat
 Aug 4 | @divya-mohan0209
-Aug 11 |
+Aug 11 | @a-mccarthy
 Aug 18 |
-Aug 25 |
+Aug 25 | @dipesh-rawat
 Sep 1 | @reylejano
 Sep 8  |
 Sep 15 |
@@ -46,7 +46,7 @@ Sep 29 | @celestehorgan
 Oct 6  | @natalisucks
 Oct 13 |
 Oct 20 |  
-Oct 27 |    
+Oct 27 |@a-mccarthy    
 Nov 3 | @divya-mohan0209
 Nov 10 |   
 Nov 17 | 

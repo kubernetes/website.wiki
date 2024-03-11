@@ -18,7 +18,7 @@ Mar 17 | KubeCon EU |
 Mar 24 | @natalisucks | @AmarNathChary
 Mar 31 | @divya-mohan0209 | @satyampsoni
 Apr 7 | @nate-double-u |
-Apr 14 | @celestehorgan |
+Apr 14 | @celestehorgan | @network-charles
 Apr 22 | @reylejano | 
 Apr 28 | @tengqm  |
 May 5 | @kbhawkey |

@@ -17,7 +17,7 @@ Mar 10 | @sftim | @rudrakshkarpe
 Mar 17 | KubeCon EU | 
 Mar 24 | @natalisucks | @AmarNathChary
 Mar 31 | @divya-mohan0209 | @satyampsoni
-Apr 7 | @nate-double-u |
+Apr 7 | @nate-double-u | @rudrakshkarpe
 Apr 14 | @celestehorgan | @network-charles
 Apr 22 | @reylejano | 
 Apr 28 | @tengqm  |
@@ -27,7 +27,7 @@ May 19 | @dipesh-rawat |
 May 26 | @sftim |
 Jun 2 | @natalisucks | 
 Jun 9 | @divya-mohan0209 | @rudrakshkarpe
-Jun 16 | @nate-double-u |
+Jun 16 | @nate-double-u | @niranjandarshann
 Jun 23 | @celestehorgan | 
 Jun 30 | @reylejano |
 Jul 7 | @kbhawkey | 
@@ -36,7 +36,7 @@ Jul 21 | @mickeyboxell |
 Jul 28 | @sftim |
 Aug 4 | @natalisucks |
 Aug 11 | @divya-mohan0209 | 
-Aug 18 | @nate-double-u | 
+Aug 18 | @nate-double-u | @Mohiit70
 Aug 25 | @celestehorgan |
 Sep 1 | @reylejano   |
 Sep 8 |  @kbhawkey | 

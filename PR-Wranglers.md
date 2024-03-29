@@ -19,7 +19,7 @@ Mar 24 | @natalisucks | @AmarNathChary
 Mar 31 | @divya-mohan0209 | @satyampsoni
 Apr 7 | @nate-double-u | @rudrakshkarpe
 Apr 14 | @celestehorgan | @network-charles
-Apr 22 | @reylejano | 
+Apr 22 | @reylejano | @salaxander
 Apr 28 | @tengqm  | @venilamusunuru
 May 5 | @kbhawkey |
 May 12 | @mickeyboxell |

@@ -23,7 +23,7 @@ Apr 22 | @reylejano | @salaxander
 Apr 28 | @tengqm  | @venilamusunuru
 May 5 | @kbhawkey |
 May 12 | @mickeyboxell |
-May 19 | @dipesh-rawat |
+May 19 | @dipesh-rawat | @steve-hardman
 May 26 | @sftim |
 Jun 2 | @natalisucks | 
 Jun 9 | @divya-mohan0209 | @rudrakshkarpe
@@ -41,7 +41,7 @@ Aug 25 | @celestehorgan |
 Sep 1 | @reylejano   |
 Sep 8 |  @kbhawkey | 
 Sep 15 | @reylejano  |
-Sep 22 | @dipesh-rawat  |
+Sep 22 | @dipesh-rawat  | @dev-johnn
 Sep 29 | @sftim   |
 Oct 6 |  @tengqm  |
 Oct 13 | @dipesh-rawat  | 

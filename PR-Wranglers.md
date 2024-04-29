@@ -24,7 +24,7 @@ Apr 28 | @tengqm  | @venilamusunuru
 May 5 | @kbhawkey |
 May 12 | @mickeyboxell |
 May 19 | @dipesh-rawat | @steve-hardman
-May 26 | @sftim |
+May 26 | @sftim | @network-charles
 Jun 2 | @natalisucks | 
 Jun 9 | @divya-mohan0209 | @rudrakshkarpe
 Jun 16 | @nate-double-u | @niranjandarshann

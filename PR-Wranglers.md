@@ -25,7 +25,7 @@ May 5 | @kbhawkey |
 May 12 | @mickeyboxell |
 May 19 | @dipesh-rawat | @steve-hardman
 May 26 | @sftim | @network-charles
-Jun 2 | @natalisucks | 
+Jun 2 | @natalisucks | @ricardoamaro
 Jun 9 | @divya-mohan0209 | @rudrakshkarpe
 Jun 16 | @nate-double-u | @niranjandarshann
 Jun 23 | @celestehorgan | 

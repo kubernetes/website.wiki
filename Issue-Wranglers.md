@@ -29,7 +29,7 @@ Jun 2 | @reylejano
 Jun 9  | @divya-mohan0209
 Jun 16 | @dipesh-rawat
 Jun 23 | @a-mccarthy
-Jun 30 | @celestehorgan
+Jun 30 | 
 Jul 7 | @natalisucks
 Jul 14| @dipesh-rawat
 Jul 21 | @reylejano
@@ -42,7 +42,7 @@ Sep 1 | @reylejano
 Sep 8  |
 Sep 15 |
 Sep 22 | @a-mccarthy
-Sep 29 | @celestehorgan
+Sep 29 | 
 Oct 6  | @natalisucks
 Oct 13 |
 Oct 20 |  

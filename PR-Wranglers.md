@@ -22,24 +22,24 @@ Apr 14 | @celestehorgan | @network-charles
 Apr 22 | @reylejano | @salaxander
 Apr 28 | @tengqm  | @venilamusunuru
 May 5 | @kbhawkey |
-May 12 | @mickeyboxell |
+May 12 | @salaxander |
 May 19 | @dipesh-rawat | @steve-hardman
 May 26 | @sftim | @network-charles
 Jun 2 | @natalisucks | @ricardoamaro
 Jun 9 | @divya-mohan0209 | @rudrakshkarpe
 Jun 16 | @nate-double-u | @niranjandarshann
-Jun 23 | @celestehorgan | 
+Jun 23 | @katcosgrove | 
 Jun 30 | @reylejano |
-Jul 7 | @kbhawkey | 
+Jul 7 | @dipesh-rawat | 
 Jul 14 | @tengqm | 
-Jul 21 | @mickeyboxell |
+Jul 21 | @salaxander |
 Jul 28 | @sftim |
 Aug 4 | @natalisucks |
 Aug 11 | @divya-mohan0209 | 
 Aug 18 | @nate-double-u | @Mohiit70
-Aug 25 | @celestehorgan |
+Aug 25 | @katcosgrove |
 Sep 1 | @reylejano   |
-Sep 8 |  @kbhawkey | 
+Sep 8 |  @salaxander | 
 Sep 15 | @reylejano  |
 Sep 22 | @dipesh-rawat  | @dev-johnn
 Sep 29 | @sftim   |
@@ -47,11 +47,11 @@ Oct 6 |  @tengqm  |
 Oct 13 | @dipesh-rawat  | 
 Oct 20 |  @natalisucks  |
 Oct 27 | @divya-mohan0209  |
-Nov 3 |  @mickeyboxell  |
+Nov 3 |  @salaxander  |
 Nov 10 | KubeCon NA  |
 Nov 17 | @nate-double-u  |
 Nov 24 |  U.S. Thanksgiving  |
-Dec 1 | @celestehorgan  |
+Dec 1 | @katcosgrove  |
 Dec 8 | @reylejano  | 
 Dec 15 | @dipesh-rawat  |
 Dec 22 | Holiday    |

@@ -29,31 +29,31 @@ Jun 2 | @reylejano
 Jun 9  | @divya-mohan0209
 Jun 16 | @dipesh-rawat
 Jun 23 | @a-mccarthy
-Jun 30 | 
+Jun 30 | @salaxander
 Jul 7 | @natalisucks
 Jul 14| @dipesh-rawat
 Jul 21 | @reylejano
-Jul 28 | @dipesh-rawat
+Jul 28 | 
 Aug 4 | @divya-mohan0209
 Aug 11 | @a-mccarthy
-Aug 18 |
+Aug 18 | @sftim
 Aug 25 | @dipesh-rawat
 Sep 1 | @reylejano
-Sep 8  |
-Sep 15 |
+Sep 8  | @natalisucks
+Sep 15 | @katcosgrove
 Sep 22 | @a-mccarthy
-Sep 29 | 
-Oct 6  | @natalisucks
-Oct 13 |
-Oct 20 |  
+Sep 29 | @salaxander 
+Oct 6  | 
+Oct 13 | 
+Oct 20 | @sftim
 Oct 27 |@a-mccarthy    
 Nov 3 | @divya-mohan0209
-Nov 10 |   
-Nov 17 | 
-Nov 24 |  
+Nov 10 | KubeCon NA 
+Nov 17 | @katcosgrove
+Nov 24 | U.S. Thanksgiving
 Dec 1 | @reylejano
-Dec 8  |   
-Dec 15 |  
+Dec 8  | @salaxander  
+Dec 15 | @natalisucks
 Dec 22 | Holiday
 Dec 29 | Holiday
 

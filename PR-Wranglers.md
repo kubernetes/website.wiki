@@ -28,7 +28,7 @@ May 26 | @sftim | @network-charles
 Jun 2 | @natalisucks | @ricardoamaro
 Jun 9 | @divya-mohan0209 | @rudrakshkarpe
 Jun 16 | @nate-double-u | @niranjandarshann
-Jun 23 | @katcosgrove | 
+Jun 23 | @katcosgrove | @AbdelatifAitBara
 Jun 30 | @reylejano |
 Jul 7 | @dipesh-rawat | 
 Jul 14 | @tengqm | 

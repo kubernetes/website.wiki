@@ -33,7 +33,7 @@ Jun 30 | @salaxander
 Jul 7 | @natalisucks
 Jul 14| @dipesh-rawat
 Jul 21 | @reylejano
-Jul 28 | 
+Jul 28 | @niranjandarshann
 Aug 4 | @divya-mohan0209
 Aug 11 | @a-mccarthy
 Aug 18 | @sftim
@@ -43,8 +43,8 @@ Sep 8  | @natalisucks
 Sep 15 | @katcosgrove
 Sep 22 | @a-mccarthy
 Sep 29 | @salaxander 
-Oct 6  | 
-Oct 13 | 
+Oct 6  | @niranjandarshann
+Oct 13 | @niranjandarshann
 Oct 20 | @sftim
 Oct 27 |@a-mccarthy    
 Nov 3 | @divya-mohan0209

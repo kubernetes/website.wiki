@@ -26,8 +26,8 @@ May 12 | @Gauravpadam
 May 19 | @dipesh-rawat
 May 26 | @natalisucks
 Jun 2 | @reylejano
-Jun 9  | @divya-mohan0209
-Jun 16 | @dipesh-rawat
+Jun 9  | @dipesh-rawat
+Jun 16 | @divya-mohan0209
 Jun 23 | @a-mccarthy
 Jun 30 | @salaxander
 Jul 7 | @natalisucks

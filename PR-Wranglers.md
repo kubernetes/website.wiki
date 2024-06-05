@@ -33,7 +33,7 @@ Jun 30 | @reylejano | @niranjandarshann
 Jul 7 | @dipesh-rawat | @niranjandarshann
 Jul 14 | @tengqm | 
 Jul 21 | @salaxander |
-Jul 28 | @sftim |
+Jul 28 | @sftim | @network-charles
 Aug 4 | @natalisucks |
 Aug 11 | @divya-mohan0209 | 
 Aug 18 | @nate-double-u | @Mohiit70
@@ -42,7 +42,7 @@ Sep 1 | @reylejano   |
 Sep 8 |  @salaxander | 
 Sep 15 | @reylejano  |
 Sep 22 | @dipesh-rawat  | @dev-johnn
-Sep 29 | @sftim   |
+Sep 29 | @sftim   | @network-charles
 Oct 6 |  @tengqm  |
 Oct 13 | @dipesh-rawat  | 
 Oct 20 |  @natalisucks  |

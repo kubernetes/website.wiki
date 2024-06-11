@@ -27,10 +27,10 @@ May 19 | @dipesh-rawat | @steve-hardman
 May 26 | @sftim | @network-charles
 Jun 2 | @natalisucks | @ricardoamaro
 Jun 9 | @divya-mohan0209 | @rudrakshkarpe
-Jun 16 | @nate-double-u | @niranjandarshann
+Jun 16 | @dipesh-rawat | @niranjandarshann
 Jun 23 | @katcosgrove | @AbdelatifAitBara
 Jun 30 | @reylejano | @niranjandarshann
-Jul 7 | @dipesh-rawat | @niranjandarshann
+Jul 7 | @nate-double-u | @niranjandarshann
 Jul 14 | @tengqm | 
 Jul 21 | @salaxander |
 Jul 28 | @sftim | @network-charles

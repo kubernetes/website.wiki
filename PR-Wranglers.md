@@ -49,7 +49,7 @@ Oct 20 |  @natalisucks  |
 Oct 27 | @divya-mohan0209  |
 Nov 3 |  @salaxander  |
 Nov 10 | KubeCon NA  |
-Nov 17 | @nate-double-u  |
+Nov 17 | @nate-double-u  | @Okabe-Junya
 Nov 24 |  U.S. Thanksgiving  |
 Dec 1 | @katcosgrove  |
 Dec 8 | @reylejano  | 

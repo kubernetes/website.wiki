@@ -37,7 +37,7 @@ Jul 28 | @sftim | @network-charles
 Aug 4 | @natalisucks |
 Aug 11 | @divya-mohan0209 | 
 Aug 18 | @nate-double-u | @Mohiit70
-Aug 25 | @katcosgrove |
+Aug 25 | @katcosgrove | @mbianchidev
 Sep 1 | @reylejano   |
 Sep 8 |  @salaxander | 
 Sep 15 | @reylejano  |

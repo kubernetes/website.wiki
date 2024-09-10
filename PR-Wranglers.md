@@ -40,7 +40,7 @@ Aug 18 | @nate-double-u | @Mohiit70
 Aug 25 | @katcosgrove | @mbianchidev
 Sep 1 | @reylejano   |
 Sep 8 |  @salaxander | @drewhagen
-Sep 15 | @reylejano  |
+Sep 15 | @reylejano  | @lavishpal
 Sep 22 | @dipesh-rawat  | @dev-johnn
 Sep 29 | @sftim   | @network-charles
 Oct 6 |  @tengqm  |

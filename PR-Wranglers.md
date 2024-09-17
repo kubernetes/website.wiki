@@ -44,7 +44,7 @@ Sep 15 | @reylejano  | @lavishpal
 Sep 22 | @dipesh-rawat  | @dev-johnn
 Sep 29 | @sftim   | @network-charles
 Oct 6 |  @tengqm  |
-Oct 13 | @dipesh-rawat  | 
+Oct 13 | @dipesh-rawat  | @steve-hardman
 Oct 20 |  @natalisucks  |
 Oct 27 | @divya-mohan0209  |
 Nov 3 |  @salaxander  |

@@ -52,7 +52,7 @@ Nov 10 | KubeCon NA  |
 Nov 17 | @nate-double-u  | @Okabe-Junya
 Nov 24 |  U.S. Thanksgiving  |
 Dec 1 | @katcosgrove  |
-Dec 8 | @reylejano  | Oline Case
+Dec 8 | @reylejano  | @occase
 Dec 15 | @dipesh-rawat  |
 Dec 22 | Holiday    |
 Dec 29 | Holiday    |

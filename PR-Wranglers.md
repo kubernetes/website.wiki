@@ -45,7 +45,7 @@ Sep 22 | @dipesh-rawat  | @dev-johnn
 Sep 29 | @sftim   | @network-charles
 Oct 6 |  @tengqm  | @rizaldim
 Oct 13 | @dipesh-rawat  | @steve-hardman
-Oct 20 |  @natalisucks  |
+Oct 20 |  @natalisucks  | @iheartNathan
 Oct 27 | @divya-mohan0209  |
 Nov 3 |  @salaxander  |
 Nov 10 | KubeCon NA  |

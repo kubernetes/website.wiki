@@ -46,7 +46,7 @@ Sep 29 | @sftim   | @network-charles
 Oct 6 |  @tengqm  | @rizaldim
 Oct 13 | @dipesh-rawat  | @steve-hardman
 Oct 20 |  @natalisucks  | @iheartNathan
-Oct 27 | @divya-mohan0209  |
+Oct 27 | @divya-mohan0209  | @tunedev
 Nov 3 |  @salaxander  |
 Nov 10 | KubeCon NA  |
 Nov 17 | @nate-double-u  | @Okabe-Junya

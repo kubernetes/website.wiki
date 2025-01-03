@@ -17,10 +17,10 @@ Mar 9 | @nate-double-u
 Mar 16 | @seokho-son
 Mar 23 | @tengqm
 Mar 30 | KubeCon EU
-Apr 6 | 
-Apr 13 | 
-Apr 20 | 
-Apr 27 | 
+Apr 6 | @shannonxtreme
+Apr 13 | @windsonsea
+Apr 20 | @drewhagen
+Apr 27 | @mengjiao-liu
 May 4 | 
 May 11 | 
 May 18 | 

@@ -12,7 +12,7 @@ Feb 2 | @tengqm  |
 Feb 9 | @dipesh-rawat  |
 Feb 16 | @nate-double-u  |
 Feb 23 | @divya-mohan0209  |
-Mar 2 | @reylejano  |
+Mar 2 | @reylejano  | @lhajouji
 Mar 9 | @salaxander  |
 Mar 16 | @katcosgrove  |
 Mar 23 | @natalisucks  |

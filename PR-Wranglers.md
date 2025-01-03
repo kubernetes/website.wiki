@@ -17,7 +17,7 @@ Mar 9 | @salaxander  |
 Mar 16 | @katcosgrove  |
 Mar 23 | @natalisucks  |
 Mar 30 | KubeCon EU
-Apr 6 | @sftim  | @SayakMukhopadhyay |
+Apr 6 | @sftim  | @lhajouji |
 Apr 13 | @divya-mohan0209  |
 Apr 20 | @dipesh-rawat  |
 Apr 27 | @nate-double-u  |

@@ -25,7 +25,7 @@ May 4 | @tengqm  |
 May 11 | @reylejano  |
 May 18 | @salaxander  |
 May 25 | @katcosgrove  |
-Jun 1 | @natalisucks  |
+Jun 1 | @natalisucks  | @lhajouji
 Jun 8 | @sftim  |
 Jun 15 | @divya-mohan0209  |
 Jun 22 | @dipesh-rawat  |

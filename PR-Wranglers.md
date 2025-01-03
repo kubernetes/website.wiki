@@ -1,4 +1,4 @@
-SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES) take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/participate/pr-wranglers/). If you are interested in participating in our PR wrangler shadow mentoring program please contact one of the SIG Doc Chairs or reach on in the [#sig-docs](https://kubernetes.slack.com/archives/C1J0BPD2M) channel in Slack.
+SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES) take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/participate/pr-wranglers/). If you are interested in participating in our PR wrangler shadow mentoring program, please contact one of the SIG Doc Chairs or reach out in the [#sig-docs](https://kubernetes.slack.com/archives/C1J0BPD2M) channel in Slack.
 
 ## 2025 Schedule 
 

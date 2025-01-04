@@ -7,14 +7,14 @@ Week | Approver | Shadow
 Jan 5 | @salaxander  |
 Jan 12 | @katcosgrove  |
 Jan 19 | @natalisucks  |
-Jan 26 | @sftim  |
+Jan 26 | @sftim  |  @network-charles
 Feb 2 | @tengqm  |
 Feb 9 | @dipesh-rawat  |
 Feb 16 | @nate-double-u  |
 Feb 23 | @divya-mohan0209  |
 Mar 2 | @reylejano  | @lhajouji
 Mar 9 | @salaxander  |
-Mar 16 | @katcosgrove  |
+Mar 16 | @katcosgrove  | @network-charles
 Mar 23 | @natalisucks  |
 Mar 30 | KubeCon EU
 Apr 6 | @sftim  | @lhajouji |
@@ -26,7 +26,7 @@ May 11 | @reylejano  |
 May 18 | @salaxander  |
 May 25 | @katcosgrove  |
 Jun 1 | @natalisucks  | @lhajouji
-Jun 8 | @sftim  |
+Jun 8 | @sftim  | @network-charles
 Jun 15 | @divya-mohan0209  |
 Jun 22 | @dipesh-rawat  |
 Jun 29 | @nate-double-u  |

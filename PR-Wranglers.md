@@ -9,7 +9,7 @@ Jan 12 | @katcosgrove  | @iheartNathan
 Jan 19 | @natalisucks  | @4rivappa
 Jan 26 | @sftim  | @network-charles
 Feb 2 | @tengqm  |
-Feb 9 | @dipesh-rawat  |
+Feb 9 | @dipesh-rawat  | @dev-johnn
 Feb 16 | @nate-double-u  |
 Feb 23 | @divya-mohan0209  | @abhilasha2418
 Mar 2 | @reylejano  | @lhajouji
@@ -19,7 +19,7 @@ Mar 23 | @natalisucks  |
 Mar 30 | KubeCon EU
 Apr 6 | @sftim  | @lhajouji |
 Apr 13 | @divya-mohan0209  |
-Apr 20 | @dipesh-rawat  |
+Apr 20 | @dipesh-rawat  | @iheartNathan
 Apr 27 | @nate-double-u  |
 May 4 | @tengqm  |
 May 11 | @reylejano  |
@@ -28,7 +28,7 @@ May 25 | @katcosgrove  | @iheartNathan
 Jun 1 | @natalisucks  | @lhajouji
 Jun 8 | @sftim  | @network-charles
 Jun 15 | @divya-mohan0209  |
-Jun 22 | @dipesh-rawat  |
+Jun 22 | @dipesh-rawat  | @steve-hardman
 Jun 29 | @nate-double-u  |
 Jul 6 | @tengqm  |
 Jul 13 | @reylejano  |
@@ -37,7 +37,7 @@ Jul 27 | @katcosgrove  |
 Aug 3 | @natalisucks  |
 Aug 10 | @sftim  |
 Aug 17 | @divya-mohan0209  |
-Aug 24 | @dipesh-rawat  |
+Aug 24 | @dipesh-rawat  | @steve-hardman
 Aug 31 | @nate-double-u  |
 Sep 7 | @tengqm  |
 Sep 14 | @reylejano  |

@@ -20,7 +20,7 @@ Mar 30 | KubeCon EU
 Apr 6 | @sftim  | @lhajouji |
 Apr 13 | @divya-mohan0209  |
 Apr 20 | @dipesh-rawat  | @iheartNathan
-Apr 27 | @nate-double-u  |
+Apr 27 | @nate-double-u  | @SayakMukhopadhyay
 May 4 | @tengqm  |
 May 11 | @reylejano  |
 May 18 | @salaxander  |

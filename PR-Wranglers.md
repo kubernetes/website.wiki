@@ -10,7 +10,7 @@ Jan 19 | @natalisucks  | @4rivappa
 Jan 26 | @sftim  | @network-charles
 Feb 2 | @tengqm  |
 Feb 9 | @dipesh-rawat  | @dev-johnn
-Feb 16 | @nate-double-u  |
+Feb 16 | @nate-double-u  | @priyanshsao
 Feb 23 | @divya-mohan0209  | @abhilasha2418
 Mar 2 | @reylejano  | @lhajouji
 Mar 9 | @salaxander  |

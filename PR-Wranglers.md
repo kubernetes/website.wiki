@@ -15,14 +15,14 @@ Feb 23 | @divya-mohan0209  | @abhilasha2418
 Mar 2 | @reylejano  | @lhajouji
 Mar 9 | @salaxander  |
 Mar 16 | @katcosgrove  | @network-charles
-Mar 23 | @natalisucks  |
+Mar 23 | @natalisucks  | @chanieljdan
 Mar 30 | KubeCon EU
 Apr 6 | @sftim  | @lhajouji |
 Apr 13 | @divya-mohan0209  |
 Apr 20 | @dipesh-rawat  | @iheartNathan
 Apr 27 | @nate-double-u  | @SayakMukhopadhyay
 May 4 | @tengqm  |
-May 11 | @reylejano  |
+May 11 | @reylejano  | @chanieljdan
 May 18 | @salaxander  |
 May 25 | @katcosgrove  | @iheartNathan
 Jun 1 | @natalisucks  | @lhajouji

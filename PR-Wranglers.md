@@ -13,7 +13,7 @@ Feb 9 | @reylejano | @dev-johnn
 Feb 16 | @nate-double-u  | @priyanshsao
 Feb 23 | @divya-mohan0209  | @abhilasha2418
 Mar 2 | @dipesh-rawat | @lhajouji
-Mar 9 | @salaxander  |
+Mar 9 | @salaxander  | @mohiit70
 Mar 16 | @katcosgrove  | @network-charles
 Mar 23 | @natalisucks  | @chanieljdan
 Mar 30 | KubeCon EU

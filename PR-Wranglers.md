@@ -9,7 +9,7 @@ Jan 12 | @katcosgrove  | @iheartNathan
 Jan 19 | @natalisucks  | @4rivappa
 Jan 26 | @sftim  | @network-charles
 Feb 2 | @tengqm  |
-Feb 9 | @reylejano | @dev-johnn
+Feb 9 | @reylejano |
 Feb 16 | @nate-double-u  | @priyanshsao
 Feb 23 | @divya-mohan0209  | @abhilasha2418
 Mar 2 | @dipesh-rawat | @lhajouji

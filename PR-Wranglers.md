@@ -27,7 +27,7 @@ May 18 | @salaxander  |
 May 25 | @katcosgrove  | @iheartNathan
 Jun 1 | @natalisucks  | @lhajouji
 Jun 8 | @sftim  | @network-charles
-Jun 15 | @divya-mohan0209  |
+Jun 15 | @divya-mohan0209  | @jayeshmahajan
 Jun 22 | @dipesh-rawat  | @steve-hardman
 Jun 29 | @nate-double-u  |
 Jul 6 | @tengqm  |

@@ -23,37 +23,37 @@ Apr 20 | @drewhagen
 Apr 27 | @mengjiao-liu
 May 4 | @Okabe-Junya
 May 11 | @SayakMukhopadhyay
-May 18 | 
-May 25 | 
-Jun 1 | 
-Jun 8 | 
-Jun 15 | 
-Jun 22 | 
-Jun 29 | 
-Jul 6 | 
-Jul 13 | 
-Jul 20 | 
-Jul 27 | 
-Aug 3 | 
-Aug 10 | 
-Aug 17 | 
-Aug 24 | 
-Aug 31 | 
-Sep 7 | 
-Sep 14 | 
-Sep 21 | 
-Sep 28 |  
-Oct 5 | 
-Oct 12 | 
-Oct 19 | 
-Oct 26 |     
-Nov 2 | 
+May 18 | @natalisucks
+May 25 | @salaxander
+Jun 1 | @katcosgrove
+Jun 8 | @a-mccarthy
+Jun 15 | @dipesh-rawat
+Jun 22 | @lmktfy
+Jun 29 | @divya-mohan0209
+Jul 6 | @reylejano
+Jul 13 | @sreeram-venkitesh
+Jul 20 | @nate-double-u
+Jul 27 | @seokho-son
+Aug 3 | @tengqm
+Aug 10 | @shannonxtreme
+Aug 17 | @windsonsea
+Aug 24 | @drewhagen
+Aug 31 | @mengjiao-liu
+Sep 7 | @Okabe-Junya
+Sep 14 | @SayakMukhopadhyay
+Sep 21 | @natalisucks
+Sep 28 | @salaxander
+Oct 5 | @katcosgrove
+Oct 12 | @a-mccarthy
+Oct 19 | @dipesh-rawat
+Oct 26 | @lmktfy   
+Nov 2 | @divya-mohan0209
 Nov 9 | KubeCon NA 
-Nov 16 | 
+Nov 16 | @reylejano
 Nov 23 | U.S. Thanksgiving
-Nov 30 | 
-Dec 7 | 
-Dec 14 |   
+Nov 30 | @sreeram-venkitesh
+Dec 7 | @nate-double-u
+Dec 14 | @seokho-son
 Dec 21 | Holiday
 Dec 28 | Holiday
 

@@ -29,13 +29,13 @@ Jun 1 | @natalisucks  | @lhajouji
 Jun 8 | @sftim  | @network-charles
 Jun 15 | @divya-mohan0209  | @jayeshmahajan
 Jun 22 | @dipesh-rawat  | @steve-hardman
-Jun 29 | @nate-double-u  |
+Jun 29 | @sftim  |
 Jul 6 | @tengqm  |
 Jul 13 | @reylejano  |
 Jul 20 | @salaxander  |
 Jul 27 | @katcosgrove  |
 Aug 3 | @natalisucks  |
-Aug 10 | @sftim  |
+Aug 10 | @nate-double-u  |
 Aug 17 | @divya-mohan0209  |
 Aug 24 | @dipesh-rawat  | @steve-hardman
 Aug 31 | @nate-double-u  |

@@ -26,10 +26,10 @@ May 11 | @reylejano  | @chanieljdan @imran1509
 May 18 | @salaxander  |
 May 25 | @katcosgrove  | @iheartNathan
 Jun 1 | @natalisucks  | @lhajouji
-Jun 8 | @sftim  | @network-charles
+Jun 8 | @lmktfy  | @network-charles
 Jun 15 | @divya-mohan0209  | @jayeshmahajan
 Jun 22 | @dipesh-rawat  | @steve-hardman
-Jun 29 | @sftim  |
+Jun 29 | @lmktfy  |
 Jul 6 | @tengqm  |
 Jul 13 | @reylejano  |
 Jul 20 | @salaxander  |
@@ -44,7 +44,7 @@ Sep 14 | @reylejano  |
 Sep 21 | @salaxander  |
 Sep 28 | @katcosgrove  |
 Oct 5 | @natalisucks  |
-Oct 12 | @sftim  |
+Oct 12 | @lmktfy  |
 Oct 19 | @divya-mohan0209  |
 Oct 26 | @dipesh-rawat  |   
 Nov 2 | @nate-double-u  |

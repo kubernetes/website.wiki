@@ -26,7 +26,7 @@ May 11 | @reylejano  | @chanieljdan @imran1509
 May 18 | @salaxander  |
 May 25 | @katcosgrove  | @iheartNathan
 Jun 1 | @natalisucks  | @lhajouji
-Jun 8 | @lmktfy  | @network-charles
+Jun 8 | @lmktfy  | 
 Jun 15 | @divya-mohan0209  | @jayeshmahajan
 Jun 22 | @dipesh-rawat  | @steve-hardman
 Jun 29 | @lmktfy  |

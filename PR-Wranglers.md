@@ -31,7 +31,7 @@ Jun 15 | @divya-mohan0209  | @jayeshmahajan
 Jun 22 | @dipesh-rawat  | @steve-hardman
 Jun 29 | @lmktfy  |
 Jul 6 | @tengqm  |
-Jul 13 | @reylejano  |
+Jul 13 | @reylejano  | @intojhanurag
 Jul 20 | @salaxander  |
 Jul 27 | @katcosgrove  |
 Aug 3 | @natalisucks  |

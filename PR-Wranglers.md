@@ -36,7 +36,7 @@ Jul 20 | @salaxander  |
 Jul 27 | @katcosgrove  |
 Aug 3 | @natalisucks  |
 Aug 10 | @nate-double-u  |
-Aug 17 | @divya-mohan0209  |
+Aug 17 | @divya-mohan0209  | @milinddethe15
 Aug 24 | @dipesh-rawat  | @steve-hardman
 Aug 31 | @nate-double-u  |
 Sep 7 | @tengqm  |

@@ -40,7 +40,7 @@ Aug 17 | @divya-mohan0209  | @milinddethe15
 Aug 24 | @dipesh-rawat  | @steve-hardman
 Aug 31 | @nate-double-u  |
 Sep 7 | @tengqm  |
-Sep 14 | @reylejano  |
+Sep 14 | @reylejano  | @OsamaNabih
 Sep 21 | @salaxander  |
 Sep 28 | @katcosgrove  |
 Oct 5 | @natalisucks  |

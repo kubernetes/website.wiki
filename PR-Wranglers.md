@@ -43,7 +43,7 @@ Sep 7 | @tengqm  |
 Sep 14 | @reylejano  | @OsamaNabih
 Sep 21 | @salaxander  |
 Sep 28 | @katcosgrove  |
-Oct 5 | @natalisucks  |
+Oct 5 | @natalisucks  | @Caesarsage
 Oct 12 | @lmktfy  |
 Oct 19 | @divya-mohan0209  |
 Oct 26 | @dipesh-rawat  |   

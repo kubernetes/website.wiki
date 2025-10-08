@@ -45,7 +45,7 @@ Sep 21 | @salaxander  |
 Sep 28 | @katcosgrove  |
 Oct 5 | @natalisucks  | @Caesarsage
 Oct 12 | @lmktfy  |
-Oct 19 | @divya-mohan0209  |
+Oct 19 | @divya-mohan0209  | @ayushhhhyqxv
 Oct 26 | @dipesh-rawat  | @yashikabadaya
 Nov 2 | @nate-double-u  |
 Nov 9 | KubeCon NA  |

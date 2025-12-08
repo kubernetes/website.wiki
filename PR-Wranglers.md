@@ -53,6 +53,6 @@ Nov 16 | @tengqm  |
 Nov 23 | U.S. Thanksgiving  |
 Nov 30 | @reylejano  |
 Dec 7 | @salaxander  |
-Dec 14 |  @katcosgrove  |
+Dec 14 |  @katcosgrove  | @kelseyj38
 Dec 21 | Holiday  |
 Dec 28 | Holiday  |

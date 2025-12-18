@@ -1,58 +1,58 @@
 SIG Docs [approvers](https://github.com/kubernetes/website/blob/master/OWNERS_ALIASES) take regular turns as the PR wrangler for the repository. For an overview of the PR wrangler role, see the [PR Wrangler section of the contributor guide](https://kubernetes.io/docs/contribute/participate/pr-wranglers/). If you are interested in participating in our PR wrangler shadow mentoring program, please contact one of the SIG Docs Chairs or reach out in the [#sig-docs](https://kubernetes.slack.com/archives/C1J0BPD2M) channel in Slack.
 
-## 2025 Schedule 
+## 2026 Schedule 
 
 Week | Approver | Shadow
 ---|---|---
-Jan 5 | @salaxander  |
-Jan 12 | @katcosgrove  | @iheartNathan
-Jan 19 | @natalisucks  | @4rivappa
-Jan 26 | @sftim  | @network-charles
-Feb 2 | @tengqm  |
-Feb 9 | @reylejano |
-Feb 16 | @nate-double-u  | @priyanshsao
-Feb 23 | @divya-mohan0209  | @abhilasha2418
-Mar 2 | @dipesh-rawat | @lhajouji
-Mar 9 | @salaxander  | @mohiit70
-Mar 16 | @katcosgrove  | @network-charles
-Mar 23 | @natalisucks  | @chanieljdan
-Mar 30 | KubeCon EU
-Apr 6 | @sftim  | @lhajouji |
-Apr 13 | @divya-mohan0209  |
-Apr 20 | @dipesh-rawat  | @iheartNathan
-Apr 27 | @nate-double-u  | @SayakMukhopadhyay
-May 4 | @tengqm  |
-May 11 | @reylejano  | @chanieljdan @imran1509
-May 18 | @salaxander  |
-May 25 | @katcosgrove  | @iheartNathan
-Jun 1 | @natalisucks  | @lhajouji
-Jun 8 | @lmktfy  | 
-Jun 15 | @divya-mohan0209  | @jayeshmahajan
-Jun 22 | @dipesh-rawat  | @steve-hardman
-Jun 29 | @lmktfy  |
-Jul 6 | @tengqm  |
-Jul 13 | @reylejano  | @intojhanurag
-Jul 20 | @salaxander  |
-Jul 27 | @katcosgrove  |
-Aug 3 | @natalisucks  |
-Aug 10 | @nate-double-u  |
-Aug 17 | @divya-mohan0209  | @milinddethe15
-Aug 24 | @dipesh-rawat  | @steve-hardman
-Aug 31 | @nate-double-u  |
-Sep 7 | @tengqm  |
-Sep 14 | @reylejano  | @OsamaNabih
-Sep 21 | @salaxander  |
-Sep 28 | @katcosgrove  |
-Oct 5 | @natalisucks  | @Caesarsage
-Oct 12 | @lmktfy  |
-Oct 19 | @divya-mohan0209  | @ayushhhhyqxv
-Oct 26 | @dipesh-rawat  | @yashikabadaya
-Nov 2 | @nate-double-u  |
-Nov 9 | KubeCon NA  |
-Nov 16 | @tengqm  |
-Nov 23 | U.S. Thanksgiving  |
-Nov 30 | @reylejano  |
-Dec 7 | @salaxander  |
-Dec 14 |  @katcosgrove  | @kelseyj38
-Dec 21 | Holiday  |
-Dec 28 | Holiday  |
+Jan 4 | @natalisucks  |
+Jan 11 | @lmktfy  | 
+Jan 18 | @tengqm  | 
+Jan 25 | @reylejano  | 
+Feb 1 | @nate-double-u  |
+Feb 8 | @divya-mohan0209 |
+Feb 15 | @dipesh-rawat  | 
+Feb 22 | @salaxander  | 
+Mar 1 | @SayakMukhopadhyay | 
+Mar 8 | @katcosgrove  | 
+Mar 15 | @natalisucks  | 
+Mar 22 | KubeCon EU
+Mar 29 | @lmktfy  |
+Apr 5 | @tengqm  | 
+Apr 12 | @reylejano  |
+Apr 19 | @nate-double-u  | 
+Apr 26 | @divya-mohan0209  | 
+May 3 | @dipesh-rawat  |
+May 10 | @salaxander  | 
+May 17 | @SayakMukhopadhyay  |
+May 24 | @katcosgrove  | 
+May 31 | @natalisucks  | 
+Jun 7 | @lmktfy  | 
+Jun 14 | @tengqm  | 
+Jun 21 | @reylejano  | 
+Jun 28 | @nate-double-u  |
+Jul 5 | @divya-mohan0209  |
+Jul 12 | @dipesh-rawat  | 
+Jul 19 | @salaxander  |
+Jul 26 | @SayakMukhopadhyay  |
+Aug 2 | @katcosgrove  |
+Aug 9 | @natalisucks  |
+Aug 16 | @lmktfy  | 
+Aug 23 | @tengqm  | 
+Aug 30 | @reylejano  |
+Sep 6 | @nate-double-u  |
+Sep 13 | @divya-mohan0209  | 
+Sep 20 | @dipesh-rawat  |
+Sep 27 | @salaxander  |
+Oct 4 | @SayakMukhopadhyay  | 
+Oct 11 | @katcosgrove  |
+Oct 18 | @natalisucks  | 
+Oct 25 | @lmktfy  | 
+Nov 1 | @tengqm  |
+Nov 8 | KubeCon NA  |
+Nov 15 | @reylejano  |
+Nov 22 | U.S. Thanksgiving  |
+Nov 29 | @nate-double-u  |
+Dec 6 | @divya-mohan0209  |
+Dec 13 | @dipesh-rawat  | 
+Dec 20 | Holiday  |
+Dec 27 | Holiday  |

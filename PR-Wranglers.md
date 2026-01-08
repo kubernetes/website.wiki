@@ -8,7 +8,7 @@ Jan 4 | @natalisucks  | @drewhagen
 Jan 11 | @lmktfy  | 
 Jan 18 | @tengqm  | 
 Jan 25 | @reylejano  | 
-Feb 1 | @nate-double-u  |
+Feb 1 | @nate-double-u  | @KashishV999
 Feb 8 | @divya-mohan0209 | @DarshanCode2005
 Feb 15 | @dipesh-rawat  | @DarshanCode2005
 Feb 22 | @salaxander  | 
@@ -16,9 +16,9 @@ Mar 1 | @SayakMukhopadhyay |
 Mar 8 | @katcosgrove  | 
 Mar 15 | @natalisucks  | 
 Mar 22 | KubeCon EU
-Mar 29 | @lmktfy  |
+Mar 29 | @lmktfy  | @KashishV999
 Apr 5 | @tengqm  | 
-Apr 12 | @reylejano  |
+Apr 12 | @reylejano  | @KashishV999
 Apr 19 | @nate-double-u  | 
 Apr 26 | @divya-mohan0209  | 
 May 3 | @dipesh-rawat  |

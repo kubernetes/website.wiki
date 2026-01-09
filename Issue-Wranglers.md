@@ -5,54 +5,54 @@ In order to reduce the onus on formal approvers and reviewers, SIG Docs communit
 Week | Issue Wrangler
 ---|---
 Jan 4 | @divya-mohan0209
-Jan 11 | 
-Jan 18 | 
-Jan 25 | 
-Feb 1 | 
-Feb 8 | 
-Feb 15 | 
-Feb 22 | 
-Mar 1 | 
-Mar 8 | 
-Mar 15 | 
+Jan 11 | @reylejano
+Jan 18 | @sreeram-venkitesh
+Jan 25 | @seokho-son
+Feb 1 | @salaxander
+Feb 8 | @shannonxtreme
+Feb 15 | @nate-double-u
+Feb 22 | @lmktfy
+Mar 1 | @tengqm
+Mar 8 | @windsonsea
+Mar 15 | @mengjiao-liu
 Mar 22 | KubeCon EU
-Mar 29 | 
-Apr 5 | 
-Apr 12 | 
-Apr 19 | 
-Apr 26 | 
-May 3 | 
-May 10 | 
-May 17 | 
-May 24 | 
-May 31 | 
-Jun 7 | 
-Jun 14 | 
-Jun 21 | 
-Jun 28 | 
-Jul 5 | 
-Jul 12 | 
-Jul 19 | 
-Jul 26 | 
-Aug 2 | 
-Aug 9 | 
-Aug 16 | 
-Aug 23 | 
-Aug 30 | 
-Sep 6 | 
-Sep 13 | 
-Sep 20 | 
-Sep 27 | 
-Oct 4 | 
-Oct 11 | 
-Oct 18 | 
-Oct 25 | 
-Nov 1 | 
-Nov 8 | 
-Nov 15 | 
+Mar 29 | @dipesh-rawat
+Apr 5 | @SayakMukhopadhyay
+Apr 12 | @katcosgrove
+Apr 19 | @drewhagen
+Apr 26 | @Okabe-Junya
+May 3 | @a-mccarthy
+May 10 | @natalisucks
+May 17 | @divya-mohan0209
+May 24 | @reylejano
+May 31 | @sreeram-venkitesh
+Jun 7 | @seokho-son
+Jun 14 | @nate-double-u
+Jun 21 | @shannonxtreme
+Jun 28 | @salaxander
+Jul 5 | @lmktfy
+Jul 12 | @tengqm
+Jul 19 | @windsonsea
+Jul 26 | @mengjiao-liu
+Aug 2 | @dipesh-rawat
+Aug 9 | @SayakMukhopadhyay
+Aug 16 | @katcosgrove
+Aug 23 | @drewhagen
+Aug 30 | @Okabe-Junya
+Sep 6 | @a-mccarthy
+Sep 13 | @natalisucks
+Sep 20 | @divya-mohan0209
+Sep 27 | @reylejano
+Oct 4 | @sreeram-venkitesh
+Oct 11 | @seokho-son
+Oct 18 | @salaxander
+Oct 25 | @shannonxtreme
+Nov 1 | @nate-double-u
+Nov 8 | KubeCon NA
+Nov 15 | @lmktfy
 Nov 22 | U.S. Thanksgiving
-Nov 29 | 
-Dec 6 | 
-Dec 13 | 
+Nov 29 | @tengqm
+Dec 6 | @windsonsea
+Dec 13 | @mengjiao-liu
 Dec 20 | Holiday
 Dec 27 | Holiday

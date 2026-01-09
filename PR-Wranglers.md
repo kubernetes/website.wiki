@@ -7,7 +7,7 @@ Week | Approver | Shadow
 Jan 4 | @natalisucks  | @drewhagen
 Jan 11 | @lmktfy  | 
 Jan 18 | @tengqm  | 
-Jan 25 | @reylejano  | 
+Jan 25 | @reylejano  | @KashishV999
 Feb 1 | @nate-double-u  | @KashishV999
 Feb 8 | @divya-mohan0209 | @DarshanCode2005
 Feb 15 | @dipesh-rawat  | @DarshanCode2005

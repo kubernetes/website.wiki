@@ -13,7 +13,7 @@ Feb 8 | @divya-mohan0209 | @DarshanCode2005
 Feb 15 | @dipesh-rawat  | @DarshanCode2005
 Feb 22 | @salaxander  | @jayesh
 Mar 1 | @SayakMukhopadhyay | 
-Mar 8 | @katcosgrove  | 
+Mar 8 | @katcosgrove  | @kelseyj38, @Nycto-c05
 Mar 15 | @natalisucks  | @Nycto-c05
 Mar 22 | KubeCon EU
 Mar 29 | @lmktfy  | @KashishV999

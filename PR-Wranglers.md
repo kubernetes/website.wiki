@@ -11,7 +11,7 @@ Jan 25 | @reylejano  |
 Feb 1 | @nate-double-u  | @KashishV999
 Feb 8 | @divya-mohan0209 | @DarshanCode2005
 Feb 15 | @dipesh-rawat  | @DarshanCode2005
-Feb 22 | @salaxander  | @jayesh
+Feb 22 | @salaxander  | @jayeshmahajan
 Mar 1 | @SayakMukhopadhyay | 
 Mar 8 | @katcosgrove  | @kelseyj38, @Nycto-c05
 Mar 15 | @natalisucks  | @Nycto-c05

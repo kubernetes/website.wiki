@@ -20,7 +20,7 @@ Mar 29 | @lmktfy  | @KashishV999
 Apr 5 | @tengqm  | @CodesbyUnnati
 Apr 12 | @reylejano  | @KashishV999
 Apr 19 | @nate-double-u  | 
-Apr 26 | @divya-mohan0209  | 
+Apr 26 | @divya-mohan0209  | @DavideRutigliano
 May 3 | @dipesh-rawat  |
 May 10 | @salaxander  | 
 May 17 | @SayakMukhopadhyay  |

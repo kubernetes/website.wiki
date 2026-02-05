@@ -21,7 +21,7 @@ Apr 5 | @tengqm  | @CodesbyUnnati
 Apr 12 | @reylejano  | @KashishV999
 Apr 19 | @nate-double-u  | @stevesynk
 Apr 26 | @divya-mohan0209  | @DavideRutigliano
-May 3 | @dipesh-rawat  |
+May 3 | @dipesh-rawat  | @kirti763
 May 10 | @salaxander  | 
 May 17 | @SayakMukhopadhyay  |
 May 24 | @katcosgrove  | 

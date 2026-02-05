@@ -15,7 +15,7 @@ Feb 22 | @salaxander  | @jayeshmahajan
 Mar 1 | @SayakMukhopadhyay | @CodesbyUnnati
 Mar 8 | @katcosgrove  | @kelseyj38, @Nycto-c05
 Mar 15 | @natalisucks  | @Nycto-c05
-Mar 22 | KubeCon EU
+Mar 22 | KubeCon EU | -
 Mar 29 | @lmktfy  | @KashishV999
 Apr 5 | @tengqm  | @CodesbyUnnati
 Apr 12 | @reylejano  | @KashishV999
@@ -48,11 +48,11 @@ Oct 11 | @katcosgrove  |
 Oct 18 | @natalisucks  | 
 Oct 25 | @lmktfy  | 
 Nov 1 | @tengqm  |
-Nov 8 | KubeCon NA  |
+Nov 8 | KubeCon NA  | -
 Nov 15 | @reylejano  |
-Nov 22 | U.S. Thanksgiving  |
+Nov 22 | U.S. Thanksgiving  | -
 Nov 29 | @nate-double-u  |
 Dec 6 | @divya-mohan0209  |
 Dec 13 | @dipesh-rawat  | 
-Dec 20 | Holiday  |
-Dec 27 | Holiday  |
+Dec 20 | Holiday  | -
+Dec 27 | Holiday  | -

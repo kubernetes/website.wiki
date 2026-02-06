@@ -25,12 +25,12 @@ May 3 | @dipesh-rawat  | @kirti763
 May 10 | @salaxander  | 
 May 17 | @SayakMukhopadhyay  | @kfess
 May 24 | @katcosgrove  | 
-May 31 | @natalisucks  | 
-Jun 7 | @lmktfy  | 
+May 31 | @natalisucks  | @yashasvimisra2798 
+Jun 7 | @lmktfy  | @yashasvimisra2798  
 Jun 14 | @tengqm  | 
 Jun 21 | @reylejano  | 
 Jun 28 | @nate-double-u  |
-Jul 5 | @divya-mohan0209  |
+Jul 5 | @divya-mohan0209  | @yashasvimisra2798 
 Jul 12 | @dipesh-rawat  | 
 Jul 19 | @salaxander  |
 Jul 26 | @SayakMukhopadhyay  |

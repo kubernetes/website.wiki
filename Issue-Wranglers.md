@@ -20,7 +20,7 @@ Mar 29 | @dipesh-rawat
 Apr 5 | @SayakMukhopadhyay
 Apr 12 | @aman4433
 Apr 19 | @drewhagen
-Apr 26 | @Okabe-Junya
+Apr 26 | @lmktfy
 May 3 | @a-mccarthy
 May 10 | @natalisucks
 May 17 | @divya-mohan0209
@@ -30,7 +30,7 @@ Jun 7 | @seokho-son
 Jun 14 | @nate-double-u
 Jun 21 | @Caesarsage
 Jun 28 | @salaxander
-Jul 5 | @lmktfy
+Jul 5 | @Okabe-Junya
 Jul 12 | @tengqm
 Jul 19 | @windsonsea
 Jul 26 | @mengjiao-liu

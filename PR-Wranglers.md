@@ -24,7 +24,7 @@ Apr 26 | @divya-mohan0209  | @DavideRutigliano
 May 3 | @dipesh-rawat  | @kirti763
 May 10 | @salaxander  | 
 May 17 | @SayakMukhopadhyay  | @kfess
-May 24 | @katcosgrove  | @KashishV999
+May 24 | @katcosgrove  | 
 May 31 | @natalisucks  | @yashasvimisra2798 
 Jun 7 | @lmktfy  | @yashasvimisra2798  
 Jun 14 | @tengqm  | 

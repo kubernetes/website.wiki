@@ -22,9 +22,9 @@ Apr 12 | @reylejano  | @KashishV999
 Apr 19 | @nate-double-u  | @stevesynk
 Apr 26 | @divya-mohan0209  | @DavideRutigliano
 May 3 | @dipesh-rawat  | @kirti763
-May 10 | @salaxander  | 
+May 10 | @salaxander  | @Caesarsage
 May 17 | @SayakMukhopadhyay  | @kfess
-May 24 | @katcosgrove  | 
+May 24 | @katcosgrove  | @Caesarsage
 May 31 | @natalisucks  | @yashasvimisra2798 
 Jun 7 | @lmktfy  | @yashasvimisra2798  
 Jun 14 | @tengqm  | 

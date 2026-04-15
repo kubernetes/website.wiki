@@ -29,7 +29,7 @@ May 31 | @natalisucks  | @yashasvimisra2798
 Jun 7 | @lmktfy  | @yashasvimisra2798  
 Jun 14 | @tengqm  | 
 Jun 21 | @reylejano  | 
-Jun 28 | @nate-double-u  |
+Jun 28 | @nate-double-u  | @victord-ef
 Jul 5 | @divya-mohan0209  | @yashasvimisra2798 
 Jul 12 | @dipesh-rawat  | 
 Jul 19 | @salaxander  |

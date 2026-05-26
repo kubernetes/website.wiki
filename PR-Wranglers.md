@@ -25,7 +25,7 @@ May 3 | @dipesh-rawat  | @kirti763
 May 10 | @salaxander  | @Caesarsage
 May 17 | @SayakMukhopadhyay  | @kfess
 May 24 | @katcosgrove  | @Caesarsage
-May 31 | @natalisucks  | @yashasvimisra2798 
+May 31 | @natalisucks  | @lavishpal
 Jun 7 | @lmktfy  | @yashasvimisra2798  
 Jun 14 | @tengqm  | 
 Jun 21 | @reylejano  | 

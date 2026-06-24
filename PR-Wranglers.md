@@ -36,7 +36,7 @@ Jul 19 | @salaxander  |
 Jul 26 | @SayakMukhopadhyay  |
 Aug 2 | @katcosgrove  |
 Aug 9 | @natalisucks  |
-Aug 16 | @lmktfy  | 
+Aug 16 | @lmktfy  | @victord-ef
 Aug 23 | @tengqm  | 
 Aug 30 | @reylejano  |
 Sep 6 | @nate-double-u  | @SwathiR03

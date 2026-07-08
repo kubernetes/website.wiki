@@ -31,7 +31,7 @@ Jun 14 | @tengqm  |
 Jun 21 | @reylejano  | @onasser1
 Jun 28 | @nate-double-u  | @victord-ef
 Jul 5 | @divya-mohan0209  | @yashasvimisra2798 
-Jul 12 | @dipesh-rawat  | 
+Jul 12 | @katcosgrove  | 
 Jul 19 | @salaxander  |
 Jul 26 | @SayakMukhopadhyay  |
 Aug 2 | @katcosgrove  |

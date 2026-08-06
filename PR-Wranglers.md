@@ -35,7 +35,7 @@ Jul 12 | @katcosgrove  |
 Jul 19 | @katcosgrove  |
 Jul 26 | @SayakMukhopadhyay  |
 Aug 2 | @katcosgrove  |
-Aug 9 | @natalisucks  |
+Aug 9 | @natalisucks  | @akamathdev
 Aug 16 | @lmktfy  | @victord-ef
 Aug 23 | @tengqm  | 
 Aug 30 | @reylejano  |

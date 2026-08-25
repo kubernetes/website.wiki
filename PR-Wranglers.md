@@ -38,7 +38,7 @@ Aug 2 | @katcosgrove  |
 Aug 9 | @natalisucks  | @akamathdev
 Aug 16 | @lmktfy  | @victord-ef
 Aug 23 | @tengqm  | 
-Aug 30 | @reylejano  |
+Aug 30 | @reylejano  | @yudocaa
 Sep 6 | @nate-double-u  | @SwathiR03
 Sep 13 | @divya-mohan0209  | 
 Sep 20 | @dipesh-rawat  |

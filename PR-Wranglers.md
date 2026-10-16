@@ -45,7 +45,7 @@ Sep 20 | @dipesh-rawat  |
 Sep 27 | @salaxander  |
 Oct 4 | @SayakMukhopadhyay  | 
 Oct 11 | @katcosgrove  |
-Oct 18 | @natalisucks  | 
+Oct 18 | @natalisucks  | @mblag
 Oct 25 | @lmktfy  | 
 Nov 1 | @tengqm  |
 Nov 8 | KubeCon NA  | -

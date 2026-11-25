@@ -51,7 +51,7 @@ Nov 1 | @tengqm  |
 Nov 8 | KubeCon NA  | -
 Nov 15 | @reylejano  |
 Nov 22 | U.S. Thanksgiving  | -
-Nov 29 | @nate-double-u  |
+Nov 29 | @nate-double-u  | - 
 Dec 6 | @divya-mohan0209  |
 Dec 13 | @dipesh-rawat  | 
 Dec 20 | Holiday  | -
